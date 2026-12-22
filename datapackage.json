@@ -1,0 +1,1005 @@
+{
+  "name": "uk-migration-by-nationality",
+  "title": "UK Immigration, Emigration and Net Migration by Nationality",
+  "description": "Net migration to the UK fell to 77,000 in the year to June 2026, down more than 90% from a peak of 944,000 in the year to March 2023. Immigration, emigration and net migration for British, EU and non-EU nationals since 2012, with older figures back to 1964.",
+  "keywords": [
+    "uk net migration",
+    "uk immigration statistics",
+    "uk emigration",
+    "net migration by nationality",
+    "eu migration to the uk",
+    "british people leaving the uk",
+    "non-eu immigration",
+    "migration by reason work study asylum",
+    "ons migration figures"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0. Source: Office for National Statistics licensed under the Open Government Licence.",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office for National Statistics, Long-term international immigration, emigration and net migration flows, provisional (year ending June 2026, released 26 November 2026)",
+      "path": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional"
+    },
+    {
+      "title": "Office for National Statistics, Long-term international migration 2.00, citizenship, UK (1964 to 2019, released 26 November 2020)",
+      "path": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalmigration200citizenshipuk"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 220,
+    "gate": {
+      "resources": {
+        "net-migration": {
+          "key": [
+            "year_ending",
+            "nationality"
+          ],
+          "dateField": "year_ending",
+          "maxKeyLoss": 0,
+          "minRows": 228
+        },
+        "by-reason": {
+          "key": [
+            "year_ending",
+            "nationality_group",
+            "reason",
+            "detail"
+          ],
+          "dateField": "year_ending",
+          "maxKeyLoss": 0
+        },
+        "top-nationalities": {
+          "key": [
+            "year_ending",
+            "nationality_group",
+            "nationality",
+            "flow",
+            "reason"
+          ],
+          "dateField": "year_ending",
+          "maxKeyLoss": 1
+        },
+        "uncertainty": {
+          "key": [
+            "year_ending",
+            "nationality",
+            "flow"
+          ],
+          "dateField": "year_ending"
+        },
+        "legacy-1964-2019": {
+          "key": [
+            "year",
+            "citizenship"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "net-migration",
+      "path": "data/net-migration.csv",
+      "title": "UK immigration, emigration and net migration by nationality, 12-month periods since June 2012",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year_ending",
+          "nationality"
+        ],
+        "fields": [
+          {
+            "name": "year_ending",
+            "type": "date",
+            "description": "Last day of the 12 months covered: 2026-06-30 means July 2025 to June 2026. Periods end every quarter, so neighbouring rows overlap."
+          },
+          {
+            "name": "nationality",
+            "type": "string",
+            "description": "All, British, EU+ or Non-EU+. EU+ is the EU plus, from June 2021, Norway, Iceland, Liechtenstein and Switzerland.",
+            "constraints": {
+              "enum": [
+                "All",
+                "British",
+                "EU+",
+                "Non-EU+"
+              ]
+            }
+          },
+          {
+            "name": "immigration",
+            "type": "integer",
+            "description": "People who moved to the UK for at least 12 months, to the nearest thousand.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "emigration",
+            "type": "integer",
+            "description": "People who left the UK for at least 12 months, to the nearest thousand.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "net_migration",
+            "type": "integer",
+            "description": "Immigration minus emigration, as published by ONS from unrounded figures. Negative when more people left than arrived."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "ONS flag for the period: Provisional (later releases will change it), Revised (changed in the latest release), both, or Unflagged.",
+            "constraints": {
+              "enum": [
+                "Unflagged",
+                "Provisional",
+                "Revised",
+                "Provisional and revised"
+              ]
+            }
+          },
+          {
+            "name": "method",
+            "type": "string",
+            "description": "ONS changed its methods in June 2021. British figures from before and after should not be compared; treat other comparisons with caution.",
+            "constraints": {
+              "enum": [
+                "Before June 2021",
+                "June 2021 onwards"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "by-reason",
+      "path": "data/by-reason.csv",
+      "title": "UK migration by reason for coming: work, study, family, humanitarian and asylum",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year_ending",
+          "nationality_group",
+          "reason",
+          "detail"
+        ],
+        "fields": [
+          {
+            "name": "year_ending",
+            "type": "date",
+            "description": "Last day of the 12 months covered: 2026-06-30 means July 2025 to June 2026. Periods end every quarter, so neighbouring rows overlap."
+          },
+          {
+            "name": "nationality_group",
+            "type": "string",
+            "description": "Non-EU+: everyone except British and EU+ nationals. EU+ visa holders: EU, Norwegian, Icelandic, Liechtenstein and Swiss nationals who came on a visa (not those with settled status, nor Irish nationals).",
+            "constraints": {
+              "enum": [
+                "EU+ visa holders",
+                "Non-EU+"
+              ]
+            }
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Reason for coming to the UK, from the first visa (All, Work, Study, Family, Humanitarian, Asylum or Other). For people leaving, the reason they first came."
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "All for the whole reason, or a part of it: main applicants and dependants for work and study; Hong Kong BN(O), resettlement and Ukraine schemes for humanitarian."
+          },
+          {
+            "name": "immigration",
+            "type": "integer",
+            "description": "People who moved to the UK for at least 12 months, to the nearest thousand.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "emigration",
+            "type": "integer",
+            "description": "People who left the UK for at least 12 months, to the nearest thousand.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "net_migration",
+            "type": "integer",
+            "description": "Immigration minus emigration, as published by ONS from unrounded figures. Negative when more people left than arrived."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "ONS flag for the period: Provisional (later releases will change it), Revised (changed in the latest release), both, or Unflagged.",
+            "constraints": {
+              "enum": [
+                "Unflagged",
+                "Provisional",
+                "Revised",
+                "Provisional and revised"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "top-nationalities",
+      "path": "data/top-nationalities.csv",
+      "title": "The ten largest nationalities arriving and leaving in each group, last five years",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year_ending",
+          "nationality_group",
+          "nationality",
+          "flow",
+          "reason"
+        ],
+        "fields": [
+          {
+            "name": "year_ending",
+            "type": "date",
+            "description": "Last day of the 12 months covered: 2026-06-30 means July 2025 to June 2026. Periods end every quarter, so neighbouring rows overlap."
+          },
+          {
+            "name": "nationality_group",
+            "type": "string",
+            "description": "Non-EU+: everyone except British and EU+ nationals. EU+ visa holders: EU, Norwegian, Icelandic, Liechtenstein and Swiss nationals who came on a visa. EU settled status: the same nationalities with the right to stay under the EU Settlement Scheme, for people already living in the UK by the end of 2020. Irish nationals are in neither.",
+            "constraints": {
+              "enum": [
+                "EU settled status",
+                "EU+ visa holders",
+                "Non-EU+"
+              ]
+            }
+          },
+          {
+            "name": "nationality",
+            "type": "string",
+            "description": "Nationality, as named by ONS. Each group lists the ten largest in the latest year, separately for arrivals and departures."
+          },
+          {
+            "name": "flow",
+            "type": "string",
+            "description": "Immigration or Emigration.",
+            "constraints": {
+              "enum": [
+                "Immigration",
+                "Emigration"
+              ]
+            }
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "All, Work, Study or Other. ONS gives no reasons for people with EU settled status.",
+            "constraints": {
+              "enum": [
+                "All",
+                "Work",
+                "Study",
+                "Other"
+              ]
+            }
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People, to the nearest thousand. Leaves out asylum seekers and resettled refugees, but includes the Ukraine and Hong Kong schemes.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "ONS flag for the period: Provisional (later releases will change it), Revised (changed in the latest release), both, or Unflagged.",
+            "constraints": {
+              "enum": [
+                "Unflagged",
+                "Provisional",
+                "Revised",
+                "Provisional and revised"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "uncertainty",
+      "path": "data/uncertainty.csv",
+      "title": "ONS's likely range around each estimate since June 2022",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year_ending",
+          "nationality",
+          "flow"
+        ],
+        "fields": [
+          {
+            "name": "year_ending",
+            "type": "date",
+            "description": "Last day of the 12 months covered: 2026-06-30 means July 2025 to June 2026. Periods end every quarter, so neighbouring rows overlap."
+          },
+          {
+            "name": "nationality",
+            "type": "string",
+            "description": "All, British, EU+ or Non-EU+. EU+ is the EU plus, from June 2021, Norway, Iceland, Liechtenstein and Switzerland.",
+            "constraints": {
+              "enum": [
+                "All",
+                "British",
+                "EU+",
+                "Non-EU+"
+              ]
+            }
+          },
+          {
+            "name": "flow",
+            "type": "string",
+            "description": "Immigration, Emigration or Net migration.",
+            "constraints": {
+              "enum": [
+                "Immigration",
+                "Emigration",
+                "Net migration"
+              ]
+            }
+          },
+          {
+            "name": "estimate",
+            "type": "integer",
+            "description": "ONS's estimate, the same as in the net-migration table."
+          },
+          {
+            "name": "lower",
+            "type": "integer",
+            "description": "Lower end of ONS's 90% range."
+          },
+          {
+            "name": "upper",
+            "type": "integer",
+            "description": "Upper end of ONS's 90% range."
+          }
+        ]
+      }
+    },
+    {
+      "name": "legacy-1964-2019",
+      "path": "data/legacy-1964-2019.csv",
+      "title": "Older survey-based series: UK migration by citizenship, calendar years 1964 to 2019",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "citizenship"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "citizenship",
+            "type": "string",
+            "description": "All, British, Non-British, EU, Non-EU, or a part of the EU. EU means the 15 members before 2004 (also used for years before 1995), then the membership at the time. Parts: EU15 (members before 2004), EU8 (Poland and seven other countries that joined in 2004), EU2 (Bulgaria and Romania). Before 1975 only All and British exist.",
+            "constraints": {
+              "enum": [
+                "All",
+                "British",
+                "Non-British",
+                "EU",
+                "EU15",
+                "EU8",
+                "EU2",
+                "Non-EU"
+              ]
+            }
+          },
+          {
+            "name": "immigration",
+            "type": "integer",
+            "description": "People who moved to the UK for at least 12 months. Published in thousands.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "emigration",
+            "type": "integer",
+            "description": "People who left the UK for at least 12 months. Published in thousands as a negative number; positive here.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "net_migration",
+            "type": "integer",
+            "description": "Net migration as published. For All in 2001 to 2011 this is the figure revised after the 2011 Census, so it doesn't equal immigration minus emigration."
+          },
+          {
+            "name": "net_migration_before_revision",
+            "type": "integer",
+            "description": "Net migration for All in 2001 to 2011 as first published, before the 2011 Census revision. Blank otherwise."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "net-migration-total",
+      "title": "UK net migration fell more than 90%, from 944,000 to 77,000, in just over three years",
+      "description": "People arriving in the UK minus people leaving, for stays of a year or more, in each 12-month period since June 2012. The latest figures are provisional.",
+      "resources": [
+        "net-migration"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "padding": {
+          "left": 5,
+          "top": 5,
+          "bottom": 5,
+          "right": 70
+        },
+        "transform": [
+          {
+            "calculate": "toDate(datum.year_ending)",
+            "as": "end"
+          },
+          {
+            "calculate": "toNumber(datum.net_migration)",
+            "as": "net"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality == 'All' && utcyear(datum.end) == 2021 && utcmonth(datum.end) == 5"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                3,
+                3
+              ],
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality == 'All' && utcyear(datum.end) == 2021 && utcmonth(datum.end) == 5"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "color": "#6b7280",
+              "fontSize": 11,
+              "text": "New method from June 2021"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              },
+              "y": {
+                "datum": 1000000
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality == 'All'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "net",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1050000
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Net migration (people)",
+                  "format": ",d",
+                  "tickCount": 6
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "end",
+                  "type": "temporal",
+                  "title": "12 months ending",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "net",
+                  "type": "quantitative",
+                  "title": "Net migration",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality == 'All'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "net",
+                    "as": "top"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.net == datum.top"
+              },
+              {
+                "calculate": "[format(datum.net, ','), 'year to ' + utcFormat(datum.end, '%B %Y')]",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 30,
+              "dy": -10,
+              "color": "#111827",
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "net",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1050000
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Net migration (people)",
+                  "format": ",d",
+                  "tickCount": 6
+                }
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality == 'All'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "end",
+                    "as": "last"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.end == datum.last"
+              },
+              {
+                "calculate": "[format(datum.net, ','), 'year to', utcFormat(datum.end, '%B %Y')]",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "dy": -16,
+              "color": "#111827",
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "net",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    1050000
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Net migration (people)",
+                  "format": ",d",
+                  "tickCount": 6
+                }
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "net-migration-by-nationality",
+      "title": "In the year to June 2026, 137,000 more British and 45,000 more EU nationals left the UK than arrived",
+      "description": "Net migration by nationality in each 12-month period since June 2012. EU includes Norway, Iceland, Liechtenstein and Switzerland from June 2021.",
+      "resources": [
+        "net-migration"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "padding": {
+          "left": 5,
+          "top": 5,
+          "bottom": 5,
+          "right": 100
+        },
+        "transform": [
+          {
+            "calculate": "toDate(datum.year_ending)",
+            "as": "end"
+          },
+          {
+            "calculate": "toNumber(datum.net_migration)",
+            "as": "net"
+          },
+          {
+            "calculate": "datum.nationality == 'EU+' ? 'EU' : datum.nationality == 'Non-EU+' ? 'Non-EU' : datum.nationality",
+            "as": "who"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "rule",
+              "color": "#9ca3af"
+            },
+            "encoding": {
+              "y": {
+                "datum": 0
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality == 'All' && utcyear(datum.end) == 2021 && utcmonth(datum.end) == 5"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                3,
+                3
+              ],
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality == 'All' && utcyear(datum.end) == 2021 && utcmonth(datum.end) == 5"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "color": "#6b7280",
+              "fontSize": 11,
+              "text": "New method from June 2021"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              },
+              "y": {
+                "datum": 1040000
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality != 'All'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "net",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    -200000,
+                    1100000
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Net migration (people)",
+                  "format": ",d",
+                  "tickCount": 6
+                }
+              },
+              "color": {
+                "field": "who",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Non-EU",
+                    "EU",
+                    "British"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "who",
+                  "title": "Nationality"
+                },
+                {
+                  "field": "end",
+                  "type": "temporal",
+                  "title": "12 months ending",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "net",
+                  "type": "quantitative",
+                  "title": "Net migration",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.nationality != 'All'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "end",
+                    "as": "last"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.end == datum.last"
+              },
+              {
+                "calculate": "datum.who + ' ' + format(datum.net, ',')",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "end",
+                "type": "temporal",
+                "scale": {
+                  "type": "utc"
+                },
+                "axis": {
+                  "title": "12 months ending",
+                  "format": "%Y",
+                  "tickCount": 7,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "net",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    -200000,
+                    1100000
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Net migration (people)",
+                  "format": ",d",
+                  "tickCount": 6
+                }
+              },
+              "color": {
+                "field": "who",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Non-EU",
+                    "EU",
+                    "British"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

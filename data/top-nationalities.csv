@@ -1,0 +1,901 @@
+year_ending,nationality_group,nationality,flow,reason,people,status
+2022-06-30,EU+ visa holders,French,Immigration,All,5000,Unflagged
+2022-06-30,EU+ visa holders,French,Immigration,Work,3000,Unflagged
+2022-06-30,EU+ visa holders,French,Immigration,Study,2000,Unflagged
+2022-06-30,EU+ visa holders,French,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,French,Immigration,All,6000,Unflagged
+2023-06-30,EU+ visa holders,French,Immigration,Work,4000,Unflagged
+2023-06-30,EU+ visa holders,French,Immigration,Study,2000,Unflagged
+2023-06-30,EU+ visa holders,French,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,French,Immigration,All,5000,Unflagged
+2024-06-30,EU+ visa holders,French,Immigration,Work,3000,Unflagged
+2024-06-30,EU+ visa holders,French,Immigration,Study,2000,Unflagged
+2024-06-30,EU+ visa holders,French,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,French,Immigration,All,5000,Revised
+2025-06-30,EU+ visa holders,French,Immigration,Work,3000,Revised
+2025-06-30,EU+ visa holders,French,Immigration,Study,2000,Revised
+2025-06-30,EU+ visa holders,French,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,French,Immigration,All,6000,Provisional
+2026-06-30,EU+ visa holders,French,Immigration,Work,3000,Provisional
+2026-06-30,EU+ visa holders,French,Immigration,Study,2000,Provisional
+2026-06-30,EU+ visa holders,French,Immigration,Other,1000,Provisional
+2022-06-30,EU+ visa holders,German,Immigration,All,4000,Unflagged
+2022-06-30,EU+ visa holders,German,Immigration,Work,2000,Unflagged
+2022-06-30,EU+ visa holders,German,Immigration,Study,2000,Unflagged
+2022-06-30,EU+ visa holders,German,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,German,Immigration,All,4000,Unflagged
+2023-06-30,EU+ visa holders,German,Immigration,Work,2000,Unflagged
+2023-06-30,EU+ visa holders,German,Immigration,Study,2000,Unflagged
+2023-06-30,EU+ visa holders,German,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,German,Immigration,All,4000,Unflagged
+2024-06-30,EU+ visa holders,German,Immigration,Work,2000,Unflagged
+2024-06-30,EU+ visa holders,German,Immigration,Study,2000,Unflagged
+2024-06-30,EU+ visa holders,German,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,German,Immigration,All,5000,Revised
+2025-06-30,EU+ visa holders,German,Immigration,Work,2000,Revised
+2025-06-30,EU+ visa holders,German,Immigration,Study,2000,Revised
+2025-06-30,EU+ visa holders,German,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,German,Immigration,All,5000,Provisional
+2026-06-30,EU+ visa holders,German,Immigration,Work,2000,Provisional
+2026-06-30,EU+ visa holders,German,Immigration,Study,2000,Provisional
+2026-06-30,EU+ visa holders,German,Immigration,Other,1000,Provisional
+2022-06-30,EU+ visa holders,Italian,Immigration,All,4000,Unflagged
+2022-06-30,EU+ visa holders,Italian,Immigration,Work,3000,Unflagged
+2022-06-30,EU+ visa holders,Italian,Immigration,Study,2000,Unflagged
+2022-06-30,EU+ visa holders,Italian,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Italian,Immigration,All,5000,Unflagged
+2023-06-30,EU+ visa holders,Italian,Immigration,Work,3000,Unflagged
+2023-06-30,EU+ visa holders,Italian,Immigration,Study,2000,Unflagged
+2023-06-30,EU+ visa holders,Italian,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Italian,Immigration,All,4000,Unflagged
+2024-06-30,EU+ visa holders,Italian,Immigration,Work,2000,Unflagged
+2024-06-30,EU+ visa holders,Italian,Immigration,Study,2000,Unflagged
+2024-06-30,EU+ visa holders,Italian,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Italian,Immigration,All,4000,Revised
+2025-06-30,EU+ visa holders,Italian,Immigration,Work,2000,Revised
+2025-06-30,EU+ visa holders,Italian,Immigration,Study,2000,Revised
+2025-06-30,EU+ visa holders,Italian,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Italian,Immigration,All,5000,Provisional
+2026-06-30,EU+ visa holders,Italian,Immigration,Work,2000,Provisional
+2026-06-30,EU+ visa holders,Italian,Immigration,Study,2000,Provisional
+2026-06-30,EU+ visa holders,Italian,Immigration,Other,1000,Provisional
+2022-06-30,EU+ visa holders,Spanish,Immigration,All,3000,Unflagged
+2022-06-30,EU+ visa holders,Spanish,Immigration,Work,2000,Unflagged
+2022-06-30,EU+ visa holders,Spanish,Immigration,Study,1000,Unflagged
+2022-06-30,EU+ visa holders,Spanish,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Immigration,All,3000,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Immigration,Work,2000,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Immigration,Study,1000,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Immigration,All,3000,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Immigration,Work,2000,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Immigration,Study,1000,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Spanish,Immigration,All,3000,Revised
+2025-06-30,EU+ visa holders,Spanish,Immigration,Work,2000,Revised
+2025-06-30,EU+ visa holders,Spanish,Immigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,Spanish,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Spanish,Immigration,All,4000,Provisional
+2026-06-30,EU+ visa holders,Spanish,Immigration,Work,2000,Provisional
+2026-06-30,EU+ visa holders,Spanish,Immigration,Study,1000,Provisional
+2026-06-30,EU+ visa holders,Spanish,Immigration,Other,1000,Provisional
+2022-06-30,EU+ visa holders,Dutch,Immigration,All,2000,Unflagged
+2022-06-30,EU+ visa holders,Dutch,Immigration,Work,1000,Unflagged
+2022-06-30,EU+ visa holders,Dutch,Immigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Dutch,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Immigration,All,2000,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Immigration,Work,1000,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Immigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Immigration,All,2000,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Immigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Immigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Dutch,Immigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Dutch,Immigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,Dutch,Immigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Dutch,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Dutch,Immigration,All,2000,Provisional
+2026-06-30,EU+ visa holders,Dutch,Immigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,Dutch,Immigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Dutch,Immigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Greek,Immigration,All,1000,Unflagged
+2022-06-30,EU+ visa holders,Greek,Immigration,Work,1000,Unflagged
+2022-06-30,EU+ visa holders,Greek,Immigration,Study,1000,Unflagged
+2022-06-30,EU+ visa holders,Greek,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Greek,Immigration,All,2000,Unflagged
+2023-06-30,EU+ visa holders,Greek,Immigration,Work,1000,Unflagged
+2023-06-30,EU+ visa holders,Greek,Immigration,Study,1000,Unflagged
+2023-06-30,EU+ visa holders,Greek,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Greek,Immigration,All,2000,Unflagged
+2024-06-30,EU+ visa holders,Greek,Immigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,Greek,Immigration,Study,1000,Unflagged
+2024-06-30,EU+ visa holders,Greek,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Greek,Immigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Greek,Immigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,Greek,Immigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,Greek,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Greek,Immigration,All,2000,Provisional
+2026-06-30,EU+ visa holders,Greek,Immigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,Greek,Immigration,Study,1000,Provisional
+2026-06-30,EU+ visa holders,Greek,Immigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Polish,Immigration,All,2000,Unflagged
+2022-06-30,EU+ visa holders,Polish,Immigration,Work,1000,Unflagged
+2022-06-30,EU+ visa holders,Polish,Immigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Polish,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Polish,Immigration,All,2000,Unflagged
+2023-06-30,EU+ visa holders,Polish,Immigration,Work,1000,Unflagged
+2023-06-30,EU+ visa holders,Polish,Immigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Polish,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Polish,Immigration,All,1000,Unflagged
+2024-06-30,EU+ visa holders,Polish,Immigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,Polish,Immigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Polish,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Polish,Immigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Polish,Immigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,Polish,Immigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Polish,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Polish,Immigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Polish,Immigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,Polish,Immigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Polish,Immigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Portuguese,Immigration,All,1000,Unflagged
+2022-06-30,EU+ visa holders,Portuguese,Immigration,Work,1000,Unflagged
+2022-06-30,EU+ visa holders,Portuguese,Immigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Portuguese,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Immigration,All,1000,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Immigration,Work,1000,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Immigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Immigration,All,1000,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Immigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Immigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Portuguese,Immigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Portuguese,Immigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,Portuguese,Immigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Portuguese,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Portuguese,Immigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Portuguese,Immigration,Work,0,Provisional
+2026-06-30,EU+ visa holders,Portuguese,Immigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Portuguese,Immigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Romanian,Immigration,All,1000,Unflagged
+2022-06-30,EU+ visa holders,Romanian,Immigration,Work,1000,Unflagged
+2022-06-30,EU+ visa holders,Romanian,Immigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Romanian,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Immigration,All,1000,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Immigration,Work,1000,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Immigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Immigration,All,1000,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Immigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Immigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Romanian,Immigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Romanian,Immigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Romanian,Immigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Romanian,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Romanian,Immigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Romanian,Immigration,Work,0,Provisional
+2026-06-30,EU+ visa holders,Romanian,Immigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Romanian,Immigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Norwegian,Immigration,All,1000,Unflagged
+2022-06-30,EU+ visa holders,Norwegian,Immigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Norwegian,Immigration,Study,1000,Unflagged
+2022-06-30,EU+ visa holders,Norwegian,Immigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Immigration,All,1000,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Immigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Immigration,Study,1000,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Immigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Immigration,All,1000,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Immigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Immigration,Study,1000,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Immigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Norwegian,Immigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Norwegian,Immigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Norwegian,Immigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,Norwegian,Immigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Norwegian,Immigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Norwegian,Immigration,Work,0,Provisional
+2026-06-30,EU+ visa holders,Norwegian,Immigration,Study,1000,Provisional
+2026-06-30,EU+ visa holders,Norwegian,Immigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,German,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,German,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,German,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,German,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,German,Emigration,All,1000,Unflagged
+2023-06-30,EU+ visa holders,German,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,German,Emigration,Study,1000,Unflagged
+2023-06-30,EU+ visa holders,German,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,German,Emigration,All,2000,Unflagged
+2024-06-30,EU+ visa holders,German,Emigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,German,Emigration,Study,1000,Unflagged
+2024-06-30,EU+ visa holders,German,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,German,Emigration,All,2000,Revised
+2025-06-30,EU+ visa holders,German,Emigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,German,Emigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,German,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,German,Emigration,All,2000,Provisional
+2026-06-30,EU+ visa holders,German,Emigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,German,Emigration,Study,1000,Provisional
+2026-06-30,EU+ visa holders,German,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,French,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,French,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,French,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,French,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,French,Emigration,All,1000,Unflagged
+2023-06-30,EU+ visa holders,French,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,French,Emigration,Study,1000,Unflagged
+2023-06-30,EU+ visa holders,French,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,French,Emigration,All,2000,Unflagged
+2024-06-30,EU+ visa holders,French,Emigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,French,Emigration,Study,1000,Unflagged
+2024-06-30,EU+ visa holders,French,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,French,Emigration,All,2000,Revised
+2025-06-30,EU+ visa holders,French,Emigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,French,Emigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,French,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,French,Emigration,All,2000,Provisional
+2026-06-30,EU+ visa holders,French,Emigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,French,Emigration,Study,1000,Provisional
+2026-06-30,EU+ visa holders,French,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Italian,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Italian,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Italian,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Italian,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Italian,Emigration,All,1000,Unflagged
+2023-06-30,EU+ visa holders,Italian,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Italian,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Italian,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Italian,Emigration,All,1000,Unflagged
+2024-06-30,EU+ visa holders,Italian,Emigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,Italian,Emigration,Study,1000,Unflagged
+2024-06-30,EU+ visa holders,Italian,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Italian,Emigration,All,2000,Revised
+2025-06-30,EU+ visa holders,Italian,Emigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,Italian,Emigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,Italian,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Italian,Emigration,All,2000,Provisional
+2026-06-30,EU+ visa holders,Italian,Emigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,Italian,Emigration,Study,1000,Provisional
+2026-06-30,EU+ visa holders,Italian,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Spanish,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Spanish,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Spanish,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Spanish,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Emigration,All,0,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Spanish,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Emigration,All,1000,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Emigration,Work,1000,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Emigration,Study,1000,Unflagged
+2024-06-30,EU+ visa holders,Spanish,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Spanish,Emigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Spanish,Emigration,Work,1000,Revised
+2025-06-30,EU+ visa holders,Spanish,Emigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,Spanish,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Spanish,Emigration,All,2000,Provisional
+2026-06-30,EU+ visa holders,Spanish,Emigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,Spanish,Emigration,Study,1000,Provisional
+2026-06-30,EU+ visa holders,Spanish,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Polish,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Polish,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Polish,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Polish,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Polish,Emigration,All,0,Unflagged
+2023-06-30,EU+ visa holders,Polish,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Polish,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Polish,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Polish,Emigration,All,0,Unflagged
+2024-06-30,EU+ visa holders,Polish,Emigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Polish,Emigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Polish,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Polish,Emigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Polish,Emigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Polish,Emigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Polish,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Polish,Emigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Polish,Emigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,Polish,Emigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Polish,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Dutch,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Dutch,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Dutch,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Dutch,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Emigration,All,0,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Dutch,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Emigration,All,0,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Emigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Emigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Dutch,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Dutch,Emigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Dutch,Emigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Dutch,Emigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Dutch,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Dutch,Emigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Dutch,Emigration,Work,1000,Provisional
+2026-06-30,EU+ visa holders,Dutch,Emigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Dutch,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Greek,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Greek,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Greek,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Greek,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Greek,Emigration,All,0,Unflagged
+2023-06-30,EU+ visa holders,Greek,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Greek,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Greek,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Greek,Emigration,All,1000,Unflagged
+2024-06-30,EU+ visa holders,Greek,Emigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Greek,Emigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Greek,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Greek,Emigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Greek,Emigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Greek,Emigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Greek,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Greek,Emigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Greek,Emigration,Work,0,Provisional
+2026-06-30,EU+ visa holders,Greek,Emigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Greek,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Norwegian,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Norwegian,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Norwegian,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Norwegian,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Emigration,All,0,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Norwegian,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Emigration,All,0,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Emigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Emigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Norwegian,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Norwegian,Emigration,All,1000,Revised
+2025-06-30,EU+ visa holders,Norwegian,Emigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Norwegian,Emigration,Study,1000,Revised
+2025-06-30,EU+ visa holders,Norwegian,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Norwegian,Emigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Norwegian,Emigration,Work,0,Provisional
+2026-06-30,EU+ visa holders,Norwegian,Emigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Norwegian,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Romanian,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Romanian,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Romanian,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Romanian,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Emigration,All,0,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Romanian,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Emigration,All,0,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Emigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Emigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Romanian,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Romanian,Emigration,All,0,Revised
+2025-06-30,EU+ visa holders,Romanian,Emigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Romanian,Emigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Romanian,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Romanian,Emigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Romanian,Emigration,Work,0,Provisional
+2026-06-30,EU+ visa holders,Romanian,Emigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Romanian,Emigration,Other,0,Provisional
+2022-06-30,EU+ visa holders,Portuguese,Emigration,All,0,Unflagged
+2022-06-30,EU+ visa holders,Portuguese,Emigration,Work,0,Unflagged
+2022-06-30,EU+ visa holders,Portuguese,Emigration,Study,0,Unflagged
+2022-06-30,EU+ visa holders,Portuguese,Emigration,Other,0,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Emigration,All,0,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Emigration,Work,0,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Emigration,Study,0,Unflagged
+2023-06-30,EU+ visa holders,Portuguese,Emigration,Other,0,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Emigration,All,0,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Emigration,Work,0,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Emigration,Study,0,Unflagged
+2024-06-30,EU+ visa holders,Portuguese,Emigration,Other,0,Unflagged
+2025-06-30,EU+ visa holders,Portuguese,Emigration,All,0,Revised
+2025-06-30,EU+ visa holders,Portuguese,Emigration,Work,0,Revised
+2025-06-30,EU+ visa holders,Portuguese,Emigration,Study,0,Revised
+2025-06-30,EU+ visa holders,Portuguese,Emigration,Other,0,Revised
+2026-06-30,EU+ visa holders,Portuguese,Emigration,All,1000,Provisional
+2026-06-30,EU+ visa holders,Portuguese,Emigration,Work,0,Provisional
+2026-06-30,EU+ visa holders,Portuguese,Emigration,Study,0,Provisional
+2026-06-30,EU+ visa holders,Portuguese,Emigration,Other,0,Provisional
+2022-06-30,EU settled status,Romanian,Immigration,All,46000,Unflagged
+2023-06-30,EU settled status,Romanian,Immigration,All,31000,Unflagged
+2024-06-30,EU settled status,Romanian,Immigration,All,19000,Unflagged
+2025-06-30,EU settled status,Romanian,Immigration,All,19000,Revised
+2026-06-30,EU settled status,Romanian,Immigration,All,12000,Provisional
+2022-06-30,EU settled status,Polish,Immigration,All,9000,Unflagged
+2023-06-30,EU settled status,Polish,Immigration,All,8000,Unflagged
+2024-06-30,EU settled status,Polish,Immigration,All,5000,Unflagged
+2025-06-30,EU settled status,Polish,Immigration,All,5000,Revised
+2026-06-30,EU settled status,Polish,Immigration,All,4000,Provisional
+2022-06-30,EU settled status,Bulgarian,Immigration,All,11000,Unflagged
+2023-06-30,EU settled status,Bulgarian,Immigration,All,7000,Unflagged
+2024-06-30,EU settled status,Bulgarian,Immigration,All,5000,Unflagged
+2025-06-30,EU settled status,Bulgarian,Immigration,All,5000,Revised
+2026-06-30,EU settled status,Bulgarian,Immigration,All,3000,Provisional
+2022-06-30,EU settled status,Italian,Immigration,All,9000,Unflagged
+2023-06-30,EU settled status,Italian,Immigration,All,6000,Unflagged
+2024-06-30,EU settled status,Italian,Immigration,All,4000,Unflagged
+2025-06-30,EU settled status,Italian,Immigration,All,4000,Revised
+2026-06-30,EU settled status,Italian,Immigration,All,3000,Provisional
+2022-06-30,EU settled status,Portuguese,Immigration,All,8000,Unflagged
+2023-06-30,EU settled status,Portuguese,Immigration,All,6000,Unflagged
+2024-06-30,EU settled status,Portuguese,Immigration,All,4000,Unflagged
+2025-06-30,EU settled status,Portuguese,Immigration,All,3000,Revised
+2026-06-30,EU settled status,Portuguese,Immigration,All,2000,Provisional
+2022-06-30,EU settled status,Spanish,Immigration,All,9000,Unflagged
+2023-06-30,EU settled status,Spanish,Immigration,All,6000,Unflagged
+2024-06-30,EU settled status,Spanish,Immigration,All,4000,Unflagged
+2025-06-30,EU settled status,Spanish,Immigration,All,3000,Revised
+2026-06-30,EU settled status,Spanish,Immigration,All,2000,Provisional
+2022-06-30,EU settled status,French,Immigration,All,3000,Unflagged
+2023-06-30,EU settled status,French,Immigration,All,2000,Unflagged
+2024-06-30,EU settled status,French,Immigration,All,2000,Unflagged
+2025-06-30,EU settled status,French,Immigration,All,2000,Revised
+2026-06-30,EU settled status,French,Immigration,All,2000,Provisional
+2022-06-30,EU settled status,German,Immigration,All,2000,Unflagged
+2023-06-30,EU settled status,German,Immigration,All,2000,Unflagged
+2024-06-30,EU settled status,German,Immigration,All,1000,Unflagged
+2025-06-30,EU settled status,German,Immigration,All,2000,Revised
+2026-06-30,EU settled status,German,Immigration,All,1000,Provisional
+2022-06-30,EU settled status,Dutch,Immigration,All,2000,Unflagged
+2023-06-30,EU settled status,Dutch,Immigration,All,2000,Unflagged
+2024-06-30,EU settled status,Dutch,Immigration,All,1000,Unflagged
+2025-06-30,EU settled status,Dutch,Immigration,All,1000,Revised
+2026-06-30,EU settled status,Dutch,Immigration,All,1000,Provisional
+2022-06-30,EU settled status,Slovak,Immigration,All,3000,Unflagged
+2023-06-30,EU settled status,Slovak,Immigration,All,2000,Unflagged
+2024-06-30,EU settled status,Slovak,Immigration,All,1000,Unflagged
+2025-06-30,EU settled status,Slovak,Immigration,All,1000,Revised
+2026-06-30,EU settled status,Slovak,Immigration,All,1000,Provisional
+2022-06-30,EU settled status,Romanian,Emigration,All,35000,Unflagged
+2023-06-30,EU settled status,Romanian,Emigration,All,37000,Unflagged
+2024-06-30,EU settled status,Romanian,Emigration,All,38000,Unflagged
+2025-06-30,EU settled status,Romanian,Emigration,All,34000,Revised
+2026-06-30,EU settled status,Romanian,Emigration,All,24000,Provisional
+2022-06-30,EU settled status,Polish,Emigration,All,25000,Unflagged
+2023-06-30,EU settled status,Polish,Emigration,All,21000,Unflagged
+2024-06-30,EU settled status,Polish,Emigration,All,23000,Unflagged
+2025-06-30,EU settled status,Polish,Emigration,All,22000,Revised
+2026-06-30,EU settled status,Polish,Emigration,All,19000,Provisional
+2022-06-30,EU settled status,Italian,Emigration,All,13000,Unflagged
+2023-06-30,EU settled status,Italian,Emigration,All,11000,Unflagged
+2024-06-30,EU settled status,Italian,Emigration,All,10000,Unflagged
+2025-06-30,EU settled status,Italian,Emigration,All,9000,Revised
+2026-06-30,EU settled status,Italian,Emigration,All,9000,Provisional
+2022-06-30,EU settled status,Bulgarian,Emigration,All,12000,Unflagged
+2023-06-30,EU settled status,Bulgarian,Emigration,All,13000,Unflagged
+2024-06-30,EU settled status,Bulgarian,Emigration,All,13000,Unflagged
+2025-06-30,EU settled status,Bulgarian,Emigration,All,10000,Revised
+2026-06-30,EU settled status,Bulgarian,Emigration,All,8000,Provisional
+2022-06-30,EU settled status,Spanish,Emigration,All,11000,Unflagged
+2023-06-30,EU settled status,Spanish,Emigration,All,10000,Unflagged
+2024-06-30,EU settled status,Spanish,Emigration,All,9000,Unflagged
+2025-06-30,EU settled status,Spanish,Emigration,All,8000,Revised
+2026-06-30,EU settled status,Spanish,Emigration,All,6000,Provisional
+2022-06-30,EU settled status,Portuguese,Emigration,All,8000,Unflagged
+2023-06-30,EU settled status,Portuguese,Emigration,All,7000,Unflagged
+2024-06-30,EU settled status,Portuguese,Emigration,All,7000,Unflagged
+2025-06-30,EU settled status,Portuguese,Emigration,All,7000,Revised
+2026-06-30,EU settled status,Portuguese,Emigration,All,6000,Provisional
+2022-06-30,EU settled status,Lithuanian,Emigration,All,6000,Unflagged
+2023-06-30,EU settled status,Lithuanian,Emigration,All,5000,Unflagged
+2024-06-30,EU settled status,Lithuanian,Emigration,All,6000,Unflagged
+2025-06-30,EU settled status,Lithuanian,Emigration,All,5000,Revised
+2026-06-30,EU settled status,Lithuanian,Emigration,All,4000,Provisional
+2022-06-30,EU settled status,French,Emigration,All,10000,Unflagged
+2023-06-30,EU settled status,French,Emigration,All,8000,Unflagged
+2024-06-30,EU settled status,French,Emigration,All,6000,Unflagged
+2025-06-30,EU settled status,French,Emigration,All,5000,Revised
+2026-06-30,EU settled status,French,Emigration,All,4000,Provisional
+2022-06-30,EU settled status,Greek,Emigration,All,4000,Unflagged
+2023-06-30,EU settled status,Greek,Emigration,All,4000,Unflagged
+2024-06-30,EU settled status,Greek,Emigration,All,4000,Unflagged
+2025-06-30,EU settled status,Greek,Emigration,All,3000,Revised
+2026-06-30,EU settled status,Greek,Emigration,All,3000,Provisional
+2022-06-30,EU settled status,Hungarian,Emigration,All,4000,Unflagged
+2023-06-30,EU settled status,Hungarian,Emigration,All,4000,Unflagged
+2024-06-30,EU settled status,Hungarian,Emigration,All,3000,Unflagged
+2025-06-30,EU settled status,Hungarian,Emigration,All,3000,Revised
+2026-06-30,EU settled status,Hungarian,Emigration,All,3000,Provisional
+2022-06-30,Non-EU+,Indian,Immigration,All,198000,Unflagged
+2022-06-30,Non-EU+,Indian,Immigration,Work,93000,Unflagged
+2022-06-30,Non-EU+,Indian,Immigration,Study,94000,Unflagged
+2022-06-30,Non-EU+,Indian,Immigration,Other,11000,Unflagged
+2023-06-30,Non-EU+,Indian,Immigration,All,307000,Unflagged
+2023-06-30,Non-EU+,Indian,Immigration,Work,136000,Unflagged
+2023-06-30,Non-EU+,Indian,Immigration,Study,159000,Unflagged
+2023-06-30,Non-EU+,Indian,Immigration,Other,12000,Unflagged
+2024-06-30,Non-EU+,Indian,Immigration,All,251000,Unflagged
+2024-06-30,Non-EU+,Indian,Immigration,Work,117000,Unflagged
+2024-06-30,Non-EU+,Indian,Immigration,Study,125000,Unflagged
+2024-06-30,Non-EU+,Indian,Immigration,Other,9000,Unflagged
+2025-06-30,Non-EU+,Indian,Immigration,All,147000,Revised
+2025-06-30,Non-EU+,Indian,Immigration,Work,51000,Revised
+2025-06-30,Non-EU+,Indian,Immigration,Study,91000,Revised
+2025-06-30,Non-EU+,Indian,Immigration,Other,5000,Revised
+2026-06-30,Non-EU+,Indian,Immigration,All,123000,Provisional
+2026-06-30,Non-EU+,Indian,Immigration,Work,40000,Provisional
+2026-06-30,Non-EU+,Indian,Immigration,Study,77000,Provisional
+2026-06-30,Non-EU+,Indian,Immigration,Other,5000,Provisional
+2022-06-30,Non-EU+,Chinese,Immigration,All,99000,Unflagged
+2022-06-30,Non-EU+,Chinese,Immigration,Work,3000,Unflagged
+2022-06-30,Non-EU+,Chinese,Immigration,Study,69000,Unflagged
+2022-06-30,Non-EU+,Chinese,Immigration,Other,26000,Unflagged
+2023-06-30,Non-EU+,Chinese,Immigration,All,91000,Unflagged
+2023-06-30,Non-EU+,Chinese,Immigration,Work,5000,Unflagged
+2023-06-30,Non-EU+,Chinese,Immigration,Study,63000,Unflagged
+2023-06-30,Non-EU+,Chinese,Immigration,Other,23000,Unflagged
+2024-06-30,Non-EU+,Chinese,Immigration,All,73000,Unflagged
+2024-06-30,Non-EU+,Chinese,Immigration,Work,5000,Unflagged
+2024-06-30,Non-EU+,Chinese,Immigration,Study,54000,Unflagged
+2024-06-30,Non-EU+,Chinese,Immigration,Other,14000,Unflagged
+2025-06-30,Non-EU+,Chinese,Immigration,All,61000,Revised
+2025-06-30,Non-EU+,Chinese,Immigration,Work,4000,Revised
+2025-06-30,Non-EU+,Chinese,Immigration,Study,48000,Revised
+2025-06-30,Non-EU+,Chinese,Immigration,Other,9000,Revised
+2026-06-30,Non-EU+,Chinese,Immigration,All,51000,Provisional
+2026-06-30,Non-EU+,Chinese,Immigration,Work,4000,Provisional
+2026-06-30,Non-EU+,Chinese,Immigration,Study,42000,Provisional
+2026-06-30,Non-EU+,Chinese,Immigration,Other,5000,Provisional
+2022-06-30,Non-EU+,Nigerian,Immigration,All,73000,Unflagged
+2022-06-30,Non-EU+,Nigerian,Immigration,Work,18000,Unflagged
+2022-06-30,Non-EU+,Nigerian,Immigration,Study,50000,Unflagged
+2022-06-30,Non-EU+,Nigerian,Immigration,Other,5000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Immigration,All,173000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Immigration,Work,55000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Immigration,Study,113000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Immigration,Other,6000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Immigration,All,129000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Immigration,Work,61000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Immigration,Study,64000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Immigration,Other,4000,Unflagged
+2025-06-30,Non-EU+,Nigerian,Immigration,All,43000,Revised
+2025-06-30,Non-EU+,Nigerian,Immigration,Work,13000,Revised
+2025-06-30,Non-EU+,Nigerian,Immigration,Study,26000,Revised
+2025-06-30,Non-EU+,Nigerian,Immigration,Other,3000,Revised
+2026-06-30,Non-EU+,Nigerian,Immigration,All,43000,Provisional
+2026-06-30,Non-EU+,Nigerian,Immigration,Work,9000,Provisional
+2026-06-30,Non-EU+,Nigerian,Immigration,Study,31000,Provisional
+2026-06-30,Non-EU+,Nigerian,Immigration,Other,3000,Provisional
+2022-06-30,Non-EU+,Pakistani,Immigration,All,41000,Unflagged
+2022-06-30,Non-EU+,Pakistani,Immigration,Work,7000,Unflagged
+2022-06-30,Non-EU+,Pakistani,Immigration,Study,18000,Unflagged
+2022-06-30,Non-EU+,Pakistani,Immigration,Other,16000,Unflagged
+2023-06-30,Non-EU+,Pakistani,Immigration,All,71000,Unflagged
+2023-06-30,Non-EU+,Pakistani,Immigration,Work,17000,Unflagged
+2023-06-30,Non-EU+,Pakistani,Immigration,Study,34000,Unflagged
+2023-06-30,Non-EU+,Pakistani,Immigration,Other,21000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Immigration,All,107000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Immigration,Work,47000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Immigration,Study,43000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Immigration,Other,17000,Unflagged
+2025-06-30,Non-EU+,Pakistani,Immigration,All,65000,Revised
+2025-06-30,Non-EU+,Pakistani,Immigration,Work,18000,Revised
+2025-06-30,Non-EU+,Pakistani,Immigration,Study,35000,Revised
+2025-06-30,Non-EU+,Pakistani,Immigration,Other,11000,Revised
+2026-06-30,Non-EU+,Pakistani,Immigration,All,40000,Provisional
+2026-06-30,Non-EU+,Pakistani,Immigration,Work,11000,Provisional
+2026-06-30,Non-EU+,Pakistani,Immigration,Study,20000,Provisional
+2026-06-30,Non-EU+,Pakistani,Immigration,Other,9000,Provisional
+2022-06-30,Non-EU+,American (USA),Immigration,All,19000,Unflagged
+2022-06-30,Non-EU+,American (USA),Immigration,Work,8000,Unflagged
+2022-06-30,Non-EU+,American (USA),Immigration,Study,8000,Unflagged
+2022-06-30,Non-EU+,American (USA),Immigration,Other,4000,Unflagged
+2023-06-30,Non-EU+,American (USA),Immigration,All,19000,Unflagged
+2023-06-30,Non-EU+,American (USA),Immigration,Work,9000,Unflagged
+2023-06-30,Non-EU+,American (USA),Immigration,Study,6000,Unflagged
+2023-06-30,Non-EU+,American (USA),Immigration,Other,4000,Unflagged
+2024-06-30,Non-EU+,American (USA),Immigration,All,19000,Unflagged
+2024-06-30,Non-EU+,American (USA),Immigration,Work,8000,Unflagged
+2024-06-30,Non-EU+,American (USA),Immigration,Study,6000,Unflagged
+2024-06-30,Non-EU+,American (USA),Immigration,Other,4000,Unflagged
+2025-06-30,Non-EU+,American (USA),Immigration,All,18000,Revised
+2025-06-30,Non-EU+,American (USA),Immigration,Work,8000,Revised
+2025-06-30,Non-EU+,American (USA),Immigration,Study,6000,Revised
+2025-06-30,Non-EU+,American (USA),Immigration,Other,4000,Revised
+2026-06-30,Non-EU+,American (USA),Immigration,All,21000,Provisional
+2026-06-30,Non-EU+,American (USA),Immigration,Work,9000,Provisional
+2026-06-30,Non-EU+,American (USA),Immigration,Study,8000,Provisional
+2026-06-30,Non-EU+,American (USA),Immigration,Other,5000,Provisional
+2022-06-30,Non-EU+,Nepalese,Immigration,All,8000,Unflagged
+2022-06-30,Non-EU+,Nepalese,Immigration,Work,2000,Unflagged
+2022-06-30,Non-EU+,Nepalese,Immigration,Study,4000,Unflagged
+2022-06-30,Non-EU+,Nepalese,Immigration,Other,2000,Unflagged
+2023-06-30,Non-EU+,Nepalese,Immigration,All,14000,Unflagged
+2023-06-30,Non-EU+,Nepalese,Immigration,Work,4000,Unflagged
+2023-06-30,Non-EU+,Nepalese,Immigration,Study,7000,Unflagged
+2023-06-30,Non-EU+,Nepalese,Immigration,Other,4000,Unflagged
+2024-06-30,Non-EU+,Nepalese,Immigration,All,21000,Unflagged
+2024-06-30,Non-EU+,Nepalese,Immigration,Work,5000,Unflagged
+2024-06-30,Non-EU+,Nepalese,Immigration,Study,11000,Unflagged
+2024-06-30,Non-EU+,Nepalese,Immigration,Other,4000,Unflagged
+2025-06-30,Non-EU+,Nepalese,Immigration,All,22000,Revised
+2025-06-30,Non-EU+,Nepalese,Immigration,Work,2000,Revised
+2025-06-30,Non-EU+,Nepalese,Immigration,Study,17000,Revised
+2025-06-30,Non-EU+,Nepalese,Immigration,Other,2000,Revised
+2026-06-30,Non-EU+,Nepalese,Immigration,All,20000,Provisional
+2026-06-30,Non-EU+,Nepalese,Immigration,Work,1000,Provisional
+2026-06-30,Non-EU+,Nepalese,Immigration,Study,17000,Provisional
+2026-06-30,Non-EU+,Nepalese,Immigration,Other,2000,Provisional
+2022-06-30,Non-EU+,Ukrainian,Immigration,All,82000,Unflagged
+2022-06-30,Non-EU+,Ukrainian,Immigration,Work,6000,Unflagged
+2022-06-30,Non-EU+,Ukrainian,Immigration,Study,1000,Unflagged
+2022-06-30,Non-EU+,Ukrainian,Immigration,Other,75000,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Immigration,All,78000,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Immigration,Work,4000,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Immigration,Study,1000,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Immigration,Other,74000,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Immigration,All,28000,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Immigration,Work,1000,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Immigration,Study,0,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Immigration,Other,27000,Unflagged
+2025-06-30,Non-EU+,Ukrainian,Immigration,All,16000,Revised
+2025-06-30,Non-EU+,Ukrainian,Immigration,Work,0,Revised
+2025-06-30,Non-EU+,Ukrainian,Immigration,Study,0,Revised
+2025-06-30,Non-EU+,Ukrainian,Immigration,Other,15000,Revised
+2026-06-30,Non-EU+,Ukrainian,Immigration,All,16000,Provisional
+2026-06-30,Non-EU+,Ukrainian,Immigration,Work,0,Provisional
+2026-06-30,Non-EU+,Ukrainian,Immigration,Study,0,Provisional
+2026-06-30,Non-EU+,Ukrainian,Immigration,Other,15000,Provisional
+2022-06-30,Non-EU+,Bangladeshi,Immigration,All,18000,Unflagged
+2022-06-30,Non-EU+,Bangladeshi,Immigration,Work,2000,Unflagged
+2022-06-30,Non-EU+,Bangladeshi,Immigration,Study,11000,Unflagged
+2022-06-30,Non-EU+,Bangladeshi,Immigration,Other,5000,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Immigration,All,30000,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Immigration,Work,7000,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Immigration,Study,17000,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Immigration,Other,6000,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Immigration,All,36000,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Immigration,Work,22000,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Immigration,Study,10000,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Immigration,Other,4000,Unflagged
+2025-06-30,Non-EU+,Bangladeshi,Immigration,All,15000,Revised
+2025-06-30,Non-EU+,Bangladeshi,Immigration,Work,4000,Revised
+2025-06-30,Non-EU+,Bangladeshi,Immigration,Study,8000,Revised
+2025-06-30,Non-EU+,Bangladeshi,Immigration,Other,3000,Revised
+2026-06-30,Non-EU+,Bangladeshi,Immigration,All,14000,Provisional
+2026-06-30,Non-EU+,Bangladeshi,Immigration,Work,3000,Provisional
+2026-06-30,Non-EU+,Bangladeshi,Immigration,Study,9000,Provisional
+2026-06-30,Non-EU+,Bangladeshi,Immigration,Other,2000,Provisional
+2022-06-30,Non-EU+,Australian,Immigration,All,6000,Unflagged
+2022-06-30,Non-EU+,Australian,Immigration,Work,5000,Unflagged
+2022-06-30,Non-EU+,Australian,Immigration,Study,1000,Unflagged
+2022-06-30,Non-EU+,Australian,Immigration,Other,1000,Unflagged
+2023-06-30,Non-EU+,Australian,Immigration,All,11000,Unflagged
+2023-06-30,Non-EU+,Australian,Immigration,Work,9000,Unflagged
+2023-06-30,Non-EU+,Australian,Immigration,Study,1000,Unflagged
+2023-06-30,Non-EU+,Australian,Immigration,Other,1000,Unflagged
+2024-06-30,Non-EU+,Australian,Immigration,All,12000,Unflagged
+2024-06-30,Non-EU+,Australian,Immigration,Work,11000,Unflagged
+2024-06-30,Non-EU+,Australian,Immigration,Study,1000,Unflagged
+2024-06-30,Non-EU+,Australian,Immigration,Other,1000,Unflagged
+2025-06-30,Non-EU+,Australian,Immigration,All,11000,Revised
+2025-06-30,Non-EU+,Australian,Immigration,Work,10000,Revised
+2025-06-30,Non-EU+,Australian,Immigration,Study,1000,Revised
+2025-06-30,Non-EU+,Australian,Immigration,Other,1000,Revised
+2026-06-30,Non-EU+,Australian,Immigration,All,11000,Provisional
+2026-06-30,Non-EU+,Australian,Immigration,Work,9000,Provisional
+2026-06-30,Non-EU+,Australian,Immigration,Study,1000,Provisional
+2026-06-30,Non-EU+,Australian,Immigration,Other,1000,Provisional
+2022-06-30,Non-EU+,Ghanaian,Immigration,All,9000,Unflagged
+2022-06-30,Non-EU+,Ghanaian,Immigration,Work,3000,Unflagged
+2022-06-30,Non-EU+,Ghanaian,Immigration,Study,3000,Unflagged
+2022-06-30,Non-EU+,Ghanaian,Immigration,Other,3000,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Immigration,All,25000,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Immigration,Work,14000,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Immigration,Study,6000,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Immigration,Other,5000,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Immigration,All,37000,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Immigration,Work,26000,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Immigration,Study,7000,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Immigration,Other,4000,Unflagged
+2025-06-30,Non-EU+,Ghanaian,Immigration,All,11000,Revised
+2025-06-30,Non-EU+,Ghanaian,Immigration,Work,4000,Revised
+2025-06-30,Non-EU+,Ghanaian,Immigration,Study,4000,Revised
+2025-06-30,Non-EU+,Ghanaian,Immigration,Other,3000,Revised
+2026-06-30,Non-EU+,Ghanaian,Immigration,All,9000,Provisional
+2026-06-30,Non-EU+,Ghanaian,Immigration,Work,3000,Provisional
+2026-06-30,Non-EU+,Ghanaian,Immigration,Study,4000,Provisional
+2026-06-30,Non-EU+,Ghanaian,Immigration,Other,2000,Provisional
+2022-06-30,Non-EU+,Indian,Emigration,All,16000,Unflagged
+2022-06-30,Non-EU+,Indian,Emigration,Work,7000,Unflagged
+2022-06-30,Non-EU+,Indian,Emigration,Study,8000,Unflagged
+2022-06-30,Non-EU+,Indian,Emigration,Other,1000,Unflagged
+2023-06-30,Non-EU+,Indian,Emigration,All,28000,Unflagged
+2023-06-30,Non-EU+,Indian,Emigration,Work,10000,Unflagged
+2023-06-30,Non-EU+,Indian,Emigration,Study,17000,Unflagged
+2023-06-30,Non-EU+,Indian,Emigration,Other,1000,Unflagged
+2024-06-30,Non-EU+,Indian,Emigration,All,63000,Unflagged
+2024-06-30,Non-EU+,Indian,Emigration,Work,22000,Unflagged
+2024-06-30,Non-EU+,Indian,Emigration,Study,38000,Unflagged
+2024-06-30,Non-EU+,Indian,Emigration,Other,3000,Unflagged
+2025-06-30,Non-EU+,Indian,Emigration,All,79000,Revised
+2025-06-30,Non-EU+,Indian,Emigration,Work,28000,Revised
+2025-06-30,Non-EU+,Indian,Emigration,Study,49000,Revised
+2025-06-30,Non-EU+,Indian,Emigration,Other,2000,Revised
+2026-06-30,Non-EU+,Indian,Emigration,All,85000,Provisional
+2026-06-30,Non-EU+,Indian,Emigration,Work,28000,Provisional
+2026-06-30,Non-EU+,Indian,Emigration,Study,55000,Provisional
+2026-06-30,Non-EU+,Indian,Emigration,Other,2000,Provisional
+2022-06-30,Non-EU+,Chinese,Emigration,All,19000,Unflagged
+2022-06-30,Non-EU+,Chinese,Emigration,Work,1000,Unflagged
+2022-06-30,Non-EU+,Chinese,Emigration,Study,17000,Unflagged
+2022-06-30,Non-EU+,Chinese,Emigration,Other,0,Unflagged
+2023-06-30,Non-EU+,Chinese,Emigration,All,40000,Unflagged
+2023-06-30,Non-EU+,Chinese,Emigration,Work,1000,Unflagged
+2023-06-30,Non-EU+,Chinese,Emigration,Study,38000,Unflagged
+2023-06-30,Non-EU+,Chinese,Emigration,Other,1000,Unflagged
+2024-06-30,Non-EU+,Chinese,Emigration,All,51000,Unflagged
+2024-06-30,Non-EU+,Chinese,Emigration,Work,2000,Unflagged
+2024-06-30,Non-EU+,Chinese,Emigration,Study,48000,Unflagged
+2024-06-30,Non-EU+,Chinese,Emigration,Other,1000,Unflagged
+2025-06-30,Non-EU+,Chinese,Emigration,All,53000,Revised
+2025-06-30,Non-EU+,Chinese,Emigration,Work,3000,Revised
+2025-06-30,Non-EU+,Chinese,Emigration,Study,48000,Revised
+2025-06-30,Non-EU+,Chinese,Emigration,Other,2000,Revised
+2026-06-30,Non-EU+,Chinese,Emigration,All,42000,Provisional
+2026-06-30,Non-EU+,Chinese,Emigration,Work,3000,Provisional
+2026-06-30,Non-EU+,Chinese,Emigration,Study,38000,Provisional
+2026-06-30,Non-EU+,Chinese,Emigration,Other,2000,Provisional
+2022-06-30,Non-EU+,Nigerian,Emigration,All,3000,Unflagged
+2022-06-30,Non-EU+,Nigerian,Emigration,Work,0,Unflagged
+2022-06-30,Non-EU+,Nigerian,Emigration,Study,2000,Unflagged
+2022-06-30,Non-EU+,Nigerian,Emigration,Other,1000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Emigration,All,5000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Emigration,Work,1000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Emigration,Study,3000,Unflagged
+2023-06-30,Non-EU+,Nigerian,Emigration,Other,1000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Emigration,All,14000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Emigration,Work,2000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Emigration,Study,10000,Unflagged
+2024-06-30,Non-EU+,Nigerian,Emigration,Other,2000,Unflagged
+2025-06-30,Non-EU+,Nigerian,Emigration,All,19000,Revised
+2025-06-30,Non-EU+,Nigerian,Emigration,Work,4000,Revised
+2025-06-30,Non-EU+,Nigerian,Emigration,Study,14000,Revised
+2025-06-30,Non-EU+,Nigerian,Emigration,Other,1000,Revised
+2026-06-30,Non-EU+,Nigerian,Emigration,All,22000,Provisional
+2026-06-30,Non-EU+,Nigerian,Emigration,Work,6000,Provisional
+2026-06-30,Non-EU+,Nigerian,Emigration,Study,14000,Provisional
+2026-06-30,Non-EU+,Nigerian,Emigration,Other,1000,Provisional
+2022-06-30,Non-EU+,Pakistani,Emigration,All,3000,Unflagged
+2022-06-30,Non-EU+,Pakistani,Emigration,Work,0,Unflagged
+2022-06-30,Non-EU+,Pakistani,Emigration,Study,1000,Unflagged
+2022-06-30,Non-EU+,Pakistani,Emigration,Other,2000,Unflagged
+2023-06-30,Non-EU+,Pakistani,Emigration,All,4000,Unflagged
+2023-06-30,Non-EU+,Pakistani,Emigration,Work,0,Unflagged
+2023-06-30,Non-EU+,Pakistani,Emigration,Study,2000,Unflagged
+2023-06-30,Non-EU+,Pakistani,Emigration,Other,2000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Emigration,All,10000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Emigration,Work,1000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Emigration,Study,5000,Unflagged
+2024-06-30,Non-EU+,Pakistani,Emigration,Other,4000,Unflagged
+2025-06-30,Non-EU+,Pakistani,Emigration,All,14000,Revised
+2025-06-30,Non-EU+,Pakistani,Emigration,Work,3000,Revised
+2025-06-30,Non-EU+,Pakistani,Emigration,Study,9000,Revised
+2025-06-30,Non-EU+,Pakistani,Emigration,Other,3000,Revised
+2026-06-30,Non-EU+,Pakistani,Emigration,All,18000,Provisional
+2026-06-30,Non-EU+,Pakistani,Emigration,Work,5000,Provisional
+2026-06-30,Non-EU+,Pakistani,Emigration,Study,10000,Provisional
+2026-06-30,Non-EU+,Pakistani,Emigration,Other,3000,Provisional
+2022-06-30,Non-EU+,Ukrainian,Emigration,All,0,Unflagged
+2022-06-30,Non-EU+,Ukrainian,Emigration,Work,0,Unflagged
+2022-06-30,Non-EU+,Ukrainian,Emigration,Study,0,Unflagged
+2022-06-30,Non-EU+,Ukrainian,Emigration,Other,0,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Emigration,All,2000,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Emigration,Work,0,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Emigration,Study,0,Unflagged
+2023-06-30,Non-EU+,Ukrainian,Emigration,Other,1000,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Emigration,All,9000,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Emigration,Work,1000,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Emigration,Study,0,Unflagged
+2024-06-30,Non-EU+,Ukrainian,Emigration,Other,8000,Unflagged
+2025-06-30,Non-EU+,Ukrainian,Emigration,All,19000,Revised
+2025-06-30,Non-EU+,Ukrainian,Emigration,Work,1000,Revised
+2025-06-30,Non-EU+,Ukrainian,Emigration,Study,0,Revised
+2025-06-30,Non-EU+,Ukrainian,Emigration,Other,18000,Revised
+2026-06-30,Non-EU+,Ukrainian,Emigration,All,16000,Provisional
+2026-06-30,Non-EU+,Ukrainian,Emigration,Work,0,Provisional
+2026-06-30,Non-EU+,Ukrainian,Emigration,Study,0,Provisional
+2026-06-30,Non-EU+,Ukrainian,Emigration,Other,16000,Provisional
+2022-06-30,Non-EU+,American (USA),Emigration,All,7000,Unflagged
+2022-06-30,Non-EU+,American (USA),Emigration,Work,3000,Unflagged
+2022-06-30,Non-EU+,American (USA),Emigration,Study,3000,Unflagged
+2022-06-30,Non-EU+,American (USA),Emigration,Other,1000,Unflagged
+2023-06-30,Non-EU+,American (USA),Emigration,All,8000,Unflagged
+2023-06-30,Non-EU+,American (USA),Emigration,Work,3000,Unflagged
+2023-06-30,Non-EU+,American (USA),Emigration,Study,3000,Unflagged
+2023-06-30,Non-EU+,American (USA),Emigration,Other,1000,Unflagged
+2024-06-30,Non-EU+,American (USA),Emigration,All,10000,Unflagged
+2024-06-30,Non-EU+,American (USA),Emigration,Work,4000,Unflagged
+2024-06-30,Non-EU+,American (USA),Emigration,Study,4000,Unflagged
+2024-06-30,Non-EU+,American (USA),Emigration,Other,2000,Unflagged
+2025-06-30,Non-EU+,American (USA),Emigration,All,11000,Revised
+2025-06-30,Non-EU+,American (USA),Emigration,Work,5000,Revised
+2025-06-30,Non-EU+,American (USA),Emigration,Study,4000,Revised
+2025-06-30,Non-EU+,American (USA),Emigration,Other,2000,Revised
+2026-06-30,Non-EU+,American (USA),Emigration,All,9000,Provisional
+2026-06-30,Non-EU+,American (USA),Emigration,Work,4000,Provisional
+2026-06-30,Non-EU+,American (USA),Emigration,Study,3000,Provisional
+2026-06-30,Non-EU+,American (USA),Emigration,Other,2000,Provisional
+2022-06-30,Non-EU+,Australian,Emigration,All,4000,Unflagged
+2022-06-30,Non-EU+,Australian,Emigration,Work,3000,Unflagged
+2022-06-30,Non-EU+,Australian,Emigration,Study,0,Unflagged
+2022-06-30,Non-EU+,Australian,Emigration,Other,0,Unflagged
+2023-06-30,Non-EU+,Australian,Emigration,All,3000,Unflagged
+2023-06-30,Non-EU+,Australian,Emigration,Work,2000,Unflagged
+2023-06-30,Non-EU+,Australian,Emigration,Study,0,Unflagged
+2023-06-30,Non-EU+,Australian,Emigration,Other,0,Unflagged
+2024-06-30,Non-EU+,Australian,Emigration,All,5000,Unflagged
+2024-06-30,Non-EU+,Australian,Emigration,Work,4000,Unflagged
+2024-06-30,Non-EU+,Australian,Emigration,Study,0,Unflagged
+2024-06-30,Non-EU+,Australian,Emigration,Other,0,Unflagged
+2025-06-30,Non-EU+,Australian,Emigration,All,6000,Revised
+2025-06-30,Non-EU+,Australian,Emigration,Work,6000,Revised
+2025-06-30,Non-EU+,Australian,Emigration,Study,0,Revised
+2025-06-30,Non-EU+,Australian,Emigration,Other,1000,Revised
+2026-06-30,Non-EU+,Australian,Emigration,All,7000,Provisional
+2026-06-30,Non-EU+,Australian,Emigration,Work,7000,Provisional
+2026-06-30,Non-EU+,Australian,Emigration,Study,0,Provisional
+2026-06-30,Non-EU+,Australian,Emigration,Other,1000,Provisional
+2022-06-30,Non-EU+,Bangladeshi,Emigration,All,1000,Unflagged
+2022-06-30,Non-EU+,Bangladeshi,Emigration,Work,0,Unflagged
+2022-06-30,Non-EU+,Bangladeshi,Emigration,Study,0,Unflagged
+2022-06-30,Non-EU+,Bangladeshi,Emigration,Other,1000,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Emigration,All,2000,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Emigration,Work,0,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Emigration,Study,1000,Unflagged
+2023-06-30,Non-EU+,Bangladeshi,Emigration,Other,1000,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Emigration,All,4000,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Emigration,Work,0,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Emigration,Study,3000,Unflagged
+2024-06-30,Non-EU+,Bangladeshi,Emigration,Other,1000,Unflagged
+2025-06-30,Non-EU+,Bangladeshi,Emigration,All,5000,Revised
+2025-06-30,Non-EU+,Bangladeshi,Emigration,Work,1000,Revised
+2025-06-30,Non-EU+,Bangladeshi,Emigration,Study,3000,Revised
+2025-06-30,Non-EU+,Bangladeshi,Emigration,Other,1000,Revised
+2026-06-30,Non-EU+,Bangladeshi,Emigration,All,5000,Provisional
+2026-06-30,Non-EU+,Bangladeshi,Emigration,Work,2000,Provisional
+2026-06-30,Non-EU+,Bangladeshi,Emigration,Study,3000,Provisional
+2026-06-30,Non-EU+,Bangladeshi,Emigration,Other,1000,Provisional
+2022-06-30,Non-EU+,Ghanaian,Emigration,All,1000,Unflagged
+2022-06-30,Non-EU+,Ghanaian,Emigration,Work,0,Unflagged
+2022-06-30,Non-EU+,Ghanaian,Emigration,Study,0,Unflagged
+2022-06-30,Non-EU+,Ghanaian,Emigration,Other,0,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Emigration,All,1000,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Emigration,Work,0,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Emigration,Study,1000,Unflagged
+2023-06-30,Non-EU+,Ghanaian,Emigration,Other,0,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Emigration,All,3000,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Emigration,Work,0,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Emigration,Study,1000,Unflagged
+2024-06-30,Non-EU+,Ghanaian,Emigration,Other,1000,Unflagged
+2025-06-30,Non-EU+,Ghanaian,Emigration,All,4000,Revised
+2025-06-30,Non-EU+,Ghanaian,Emigration,Work,1000,Revised
+2025-06-30,Non-EU+,Ghanaian,Emigration,Study,3000,Revised
+2025-06-30,Non-EU+,Ghanaian,Emigration,Other,0,Revised
+2026-06-30,Non-EU+,Ghanaian,Emigration,All,5000,Provisional
+2026-06-30,Non-EU+,Ghanaian,Emigration,Work,2000,Provisional
+2026-06-30,Non-EU+,Ghanaian,Emigration,Study,2000,Provisional
+2026-06-30,Non-EU+,Ghanaian,Emigration,Other,1000,Provisional
+2022-06-30,Non-EU+,Canadian,Emigration,All,3000,Unflagged
+2022-06-30,Non-EU+,Canadian,Emigration,Work,1000,Unflagged
+2022-06-30,Non-EU+,Canadian,Emigration,Study,1000,Unflagged
+2022-06-30,Non-EU+,Canadian,Emigration,Other,0,Unflagged
+2023-06-30,Non-EU+,Canadian,Emigration,All,3000,Unflagged
+2023-06-30,Non-EU+,Canadian,Emigration,Work,1000,Unflagged
+2023-06-30,Non-EU+,Canadian,Emigration,Study,1000,Unflagged
+2023-06-30,Non-EU+,Canadian,Emigration,Other,0,Unflagged
+2024-06-30,Non-EU+,Canadian,Emigration,All,4000,Unflagged
+2024-06-30,Non-EU+,Canadian,Emigration,Work,2000,Unflagged
+2024-06-30,Non-EU+,Canadian,Emigration,Study,2000,Unflagged
+2024-06-30,Non-EU+,Canadian,Emigration,Other,0,Unflagged
+2025-06-30,Non-EU+,Canadian,Emigration,All,4000,Revised
+2025-06-30,Non-EU+,Canadian,Emigration,Work,2000,Revised
+2025-06-30,Non-EU+,Canadian,Emigration,Study,2000,Revised
+2025-06-30,Non-EU+,Canadian,Emigration,Other,0,Revised
+2026-06-30,Non-EU+,Canadian,Emigration,All,4000,Provisional
+2026-06-30,Non-EU+,Canadian,Emigration,Work,2000,Provisional
+2026-06-30,Non-EU+,Canadian,Emigration,Study,1000,Provisional
+2026-06-30,Non-EU+,Canadian,Emigration,Other,0,Provisional

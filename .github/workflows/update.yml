@@ -1,0 +1,42 @@
+# Rebuilds data/ from the newest ONS long-term international migration workbook (released in late May and late
+# November). When the data changed it passes the data gate (datasets/datapressr) and is committed to main; an issue
+# flags the quoted figures for an agent. The build fails, and nothing is committed, if the tables change shape.
+name: update
+on:
+  schedule:
+    - cron: "37 10 3,28 * *"   # 3rd and 28th of each month, 10:37 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install workbook readers
+        run: pip install openpyxl==3.1.5 xlrd==2.0.2
+      - name: Fetch and build
+        run: python3 scripts/build.py
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+      - name: Commit to main when the data changed; flag the quoted figures for an agent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/; then echo "Data unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Update data"
+          git push
+          if ! gh issue list --state open --search "in:title quoted figures" --json number -q '.[0].number' | grep -q .; then
+            gh issue create --title "Data refreshed: update the quoted figures" --body "ONS published a new release; the data gate passed and the data is on main. For an agent (no human review needed): update README.md (lede, What stands out, Caveats), the datapackage.json description, source title and view titles, and fact-check any changed headline number."
+          fi

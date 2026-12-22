@@ -1,0 +1,617 @@
+year_ending,nationality_group,reason,detail,immigration,emigration,net_migration,status
+2021-06-30,EU+ visa holders,All,All,5000,0,5000,Unflagged
+2021-06-30,EU+ visa holders,Work,All,5000,0,5000,Unflagged
+2021-06-30,EU+ visa holders,Work,Main applicants,4000,0,4000,Unflagged
+2021-06-30,EU+ visa holders,Work,Dependants,0,0,0,Unflagged
+2021-06-30,EU+ visa holders,Study,All,0,0,0,Unflagged
+2021-06-30,EU+ visa holders,Study,Main applicants,0,0,0,Unflagged
+2021-06-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2021-06-30,EU+ visa holders,Family,All,0,0,0,Unflagged
+2021-06-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2021-06-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2021-09-30,EU+ visa holders,All,All,20000,0,19000,Unflagged
+2021-09-30,EU+ visa holders,Work,All,10000,0,10000,Unflagged
+2021-09-30,EU+ visa holders,Work,Main applicants,9000,0,9000,Unflagged
+2021-09-30,EU+ visa holders,Work,Dependants,2000,0,2000,Unflagged
+2021-09-30,EU+ visa holders,Study,All,9000,0,9000,Unflagged
+2021-09-30,EU+ visa holders,Study,Main applicants,9000,0,9000,Unflagged
+2021-09-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2021-09-30,EU+ visa holders,Family,All,0,0,0,Unflagged
+2021-09-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2021-09-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2021-12-31,EU+ visa holders,All,All,25000,0,25000,Unflagged
+2021-12-31,EU+ visa holders,Work,All,14000,0,14000,Unflagged
+2021-12-31,EU+ visa holders,Work,Main applicants,12000,0,12000,Unflagged
+2021-12-31,EU+ visa holders,Work,Dependants,2000,0,2000,Unflagged
+2021-12-31,EU+ visa holders,Study,All,10000,0,10000,Unflagged
+2021-12-31,EU+ visa holders,Study,Main applicants,10000,0,10000,Unflagged
+2021-12-31,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2021-12-31,EU+ visa holders,Family,All,0,0,0,Unflagged
+2021-12-31,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2021-12-31,EU+ visa holders,Other,All,0,0,0,Unflagged
+2022-03-31,EU+ visa holders,All,All,30000,0,29000,Unflagged
+2022-03-31,EU+ visa holders,Work,All,18000,0,18000,Unflagged
+2022-03-31,EU+ visa holders,Work,Main applicants,15000,0,15000,Unflagged
+2022-03-31,EU+ visa holders,Work,Dependants,3000,0,3000,Unflagged
+2022-03-31,EU+ visa holders,Study,All,11000,0,11000,Unflagged
+2022-03-31,EU+ visa holders,Study,Main applicants,11000,0,11000,Unflagged
+2022-03-31,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2022-03-31,EU+ visa holders,Family,All,1000,0,0,Unflagged
+2022-03-31,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2022-03-31,EU+ visa holders,Other,All,0,0,0,Unflagged
+2022-06-30,EU+ visa holders,All,All,30000,0,30000,Unflagged
+2022-06-30,EU+ visa holders,Work,All,18000,0,18000,Unflagged
+2022-06-30,EU+ visa holders,Work,Main applicants,15000,0,15000,Unflagged
+2022-06-30,EU+ visa holders,Work,Dependants,3000,0,3000,Unflagged
+2022-06-30,EU+ visa holders,Study,All,11000,0,11000,Unflagged
+2022-06-30,EU+ visa holders,Study,Main applicants,11000,0,11000,Unflagged
+2022-06-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2022-06-30,EU+ visa holders,Family,All,1000,0,1000,Unflagged
+2022-06-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2022-06-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2022-09-30,EU+ visa holders,All,All,32000,1000,31000,Unflagged
+2022-09-30,EU+ visa holders,Work,All,19000,0,19000,Unflagged
+2022-09-30,EU+ visa holders,Work,Main applicants,15000,0,15000,Unflagged
+2022-09-30,EU+ visa holders,Work,Dependants,4000,0,4000,Unflagged
+2022-09-30,EU+ visa holders,Study,All,12000,0,12000,Unflagged
+2022-09-30,EU+ visa holders,Study,Main applicants,12000,0,12000,Unflagged
+2022-09-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2022-09-30,EU+ visa holders,Family,All,1000,0,1000,Unflagged
+2022-09-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2022-09-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2022-12-31,EU+ visa holders,All,All,32000,2000,30000,Unflagged
+2022-12-31,EU+ visa holders,Work,All,19000,1000,18000,Unflagged
+2022-12-31,EU+ visa holders,Work,Main applicants,15000,1000,14000,Unflagged
+2022-12-31,EU+ visa holders,Work,Dependants,4000,0,4000,Unflagged
+2022-12-31,EU+ visa holders,Study,All,11000,1000,10000,Unflagged
+2022-12-31,EU+ visa holders,Study,Main applicants,11000,1000,10000,Unflagged
+2022-12-31,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2022-12-31,EU+ visa holders,Family,All,1000,0,1000,Unflagged
+2022-12-31,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2022-12-31,EU+ visa holders,Other,All,0,0,0,Unflagged
+2023-03-31,EU+ visa holders,All,All,32000,3000,29000,Unflagged
+2023-03-31,EU+ visa holders,Work,All,19000,1000,17000,Unflagged
+2023-03-31,EU+ visa holders,Work,Main applicants,15000,1000,13000,Unflagged
+2023-03-31,EU+ visa holders,Work,Dependants,4000,0,4000,Unflagged
+2023-03-31,EU+ visa holders,Study,All,11000,2000,9000,Unflagged
+2023-03-31,EU+ visa holders,Study,Main applicants,11000,2000,9000,Unflagged
+2023-03-31,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2023-03-31,EU+ visa holders,Family,All,1000,0,1000,Unflagged
+2023-03-31,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2023-03-31,EU+ visa holders,Other,All,0,0,0,Unflagged
+2023-06-30,EU+ visa holders,All,All,32000,5000,27000,Unflagged
+2023-06-30,EU+ visa holders,Work,All,18000,2000,16000,Unflagged
+2023-06-30,EU+ visa holders,Work,Main applicants,14000,2000,13000,Unflagged
+2023-06-30,EU+ visa holders,Work,Dependants,4000,0,4000,Unflagged
+2023-06-30,EU+ visa holders,Study,All,11000,2000,9000,Unflagged
+2023-06-30,EU+ visa holders,Study,Main applicants,11000,2000,9000,Unflagged
+2023-06-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2023-06-30,EU+ visa holders,Family,All,2000,0,2000,Unflagged
+2023-06-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2023-06-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2023-09-30,EU+ visa holders,All,All,32000,6000,26000,Unflagged
+2023-09-30,EU+ visa holders,Work,All,17000,3000,14000,Unflagged
+2023-09-30,EU+ visa holders,Work,Main applicants,13000,2000,11000,Unflagged
+2023-09-30,EU+ visa holders,Work,Dependants,4000,0,3000,Unflagged
+2023-09-30,EU+ visa holders,Study,All,12000,3000,9000,Unflagged
+2023-09-30,EU+ visa holders,Study,Main applicants,12000,3000,9000,Unflagged
+2023-09-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2023-09-30,EU+ visa holders,Family,All,2000,0,2000,Unflagged
+2023-09-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2023-09-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2023-12-31,EU+ visa holders,All,All,31000,7000,24000,Unflagged
+2023-12-31,EU+ visa holders,Work,All,17000,4000,13000,Unflagged
+2023-12-31,EU+ visa holders,Work,Main applicants,13000,3000,10000,Unflagged
+2023-12-31,EU+ visa holders,Work,Dependants,4000,1000,3000,Unflagged
+2023-12-31,EU+ visa holders,Study,All,12000,4000,8000,Unflagged
+2023-12-31,EU+ visa holders,Study,Main applicants,11000,4000,8000,Unflagged
+2023-12-31,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2023-12-31,EU+ visa holders,Family,All,2000,0,2000,Unflagged
+2023-12-31,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2023-12-31,EU+ visa holders,Other,All,0,0,0,Unflagged
+2024-03-31,EU+ visa holders,All,All,31000,8000,23000,Unflagged
+2024-03-31,EU+ visa holders,Work,All,16000,4000,12000,Unflagged
+2024-03-31,EU+ visa holders,Work,Main applicants,12000,4000,9000,Unflagged
+2024-03-31,EU+ visa holders,Work,Dependants,4000,1000,3000,Unflagged
+2024-03-31,EU+ visa holders,Study,All,11000,4000,8000,Unflagged
+2024-03-31,EU+ visa holders,Study,Main applicants,11000,4000,7000,Unflagged
+2024-03-31,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2024-03-31,EU+ visa holders,Family,All,3000,0,2000,Unflagged
+2024-03-31,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2024-03-31,EU+ visa holders,Other,All,0,0,0,Unflagged
+2024-06-30,EU+ visa holders,All,All,31000,10000,21000,Unflagged
+2024-06-30,EU+ visa holders,Work,All,16000,5000,11000,Unflagged
+2024-06-30,EU+ visa holders,Work,Main applicants,12000,4000,8000,Unflagged
+2024-06-30,EU+ visa holders,Work,Dependants,4000,1000,3000,Unflagged
+2024-06-30,EU+ visa holders,Study,All,12000,5000,7000,Unflagged
+2024-06-30,EU+ visa holders,Study,Main applicants,11000,4000,7000,Unflagged
+2024-06-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2024-06-30,EU+ visa holders,Family,All,3000,0,3000,Unflagged
+2024-06-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2024-06-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2024-09-30,EU+ visa holders,All,All,33000,12000,21000,Unflagged
+2024-09-30,EU+ visa holders,Work,All,16000,6000,10000,Unflagged
+2024-09-30,EU+ visa holders,Work,Main applicants,12000,5000,7000,Unflagged
+2024-09-30,EU+ visa holders,Work,Dependants,4000,1000,3000,Unflagged
+2024-09-30,EU+ visa holders,Study,All,13000,6000,8000,Unflagged
+2024-09-30,EU+ visa holders,Study,Main applicants,13000,6000,8000,Unflagged
+2024-09-30,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2024-09-30,EU+ visa holders,Family,All,3000,0,3000,Unflagged
+2024-09-30,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2024-09-30,EU+ visa holders,Other,All,0,0,0,Unflagged
+2024-12-31,EU+ visa holders,All,All,34000,13000,20000,Unflagged
+2024-12-31,EU+ visa holders,Work,All,16000,7000,9000,Unflagged
+2024-12-31,EU+ visa holders,Work,Main applicants,12000,5000,6000,Unflagged
+2024-12-31,EU+ visa holders,Work,Dependants,4000,1000,3000,Unflagged
+2024-12-31,EU+ visa holders,Study,All,14000,6000,7000,Unflagged
+2024-12-31,EU+ visa holders,Study,Main applicants,14000,6000,7000,Unflagged
+2024-12-31,EU+ visa holders,Study,Dependants,0,0,0,Unflagged
+2024-12-31,EU+ visa holders,Family,All,3000,0,3000,Unflagged
+2024-12-31,EU+ visa holders,Asylum,All,0,0,0,Unflagged
+2024-12-31,EU+ visa holders,Other,All,0,0,0,Unflagged
+2025-03-31,EU+ visa holders,All,All,32000,13000,19000,Revised
+2025-03-31,EU+ visa holders,Work,All,15000,7000,9000,Revised
+2025-03-31,EU+ visa holders,Work,Main applicants,11000,5000,6000,Revised
+2025-03-31,EU+ visa holders,Work,Dependants,4000,1000,3000,Revised
+2025-03-31,EU+ visa holders,Study,All,13000,6000,7000,Revised
+2025-03-31,EU+ visa holders,Study,Main applicants,13000,6000,7000,Revised
+2025-03-31,EU+ visa holders,Study,Dependants,0,0,0,Revised
+2025-03-31,EU+ visa holders,Family,All,3000,0,3000,Revised
+2025-03-31,EU+ visa holders,Asylum,All,0,0,0,Revised
+2025-03-31,EU+ visa holders,Other,All,0,0,0,Revised
+2025-06-30,EU+ visa holders,All,All,33000,14000,19000,Revised
+2025-06-30,EU+ visa holders,Work,All,15000,7000,8000,Revised
+2025-06-30,EU+ visa holders,Work,Main applicants,11000,6000,6000,Revised
+2025-06-30,EU+ visa holders,Work,Dependants,4000,1000,3000,Revised
+2025-06-30,EU+ visa holders,Study,All,13000,6000,7000,Revised
+2025-06-30,EU+ visa holders,Study,Main applicants,13000,6000,7000,Revised
+2025-06-30,EU+ visa holders,Study,Dependants,0,0,0,Revised
+2025-06-30,EU+ visa holders,Family,All,3000,1000,3000,Revised
+2025-06-30,EU+ visa holders,Asylum,All,0,0,0,Revised
+2025-06-30,EU+ visa holders,Other,All,1000,0,1000,Revised
+2025-09-30,EU+ visa holders,All,All,36000,15000,21000,Provisional and revised
+2025-09-30,EU+ visa holders,Work,All,16000,7000,9000,Provisional and revised
+2025-09-30,EU+ visa holders,Work,Main applicants,12000,6000,6000,Provisional and revised
+2025-09-30,EU+ visa holders,Work,Dependants,4000,1000,3000,Provisional and revised
+2025-09-30,EU+ visa holders,Study,All,15000,7000,8000,Provisional and revised
+2025-09-30,EU+ visa holders,Study,Main applicants,15000,7000,8000,Provisional and revised
+2025-09-30,EU+ visa holders,Study,Dependants,0,0,0,Provisional and revised
+2025-09-30,EU+ visa holders,Family,All,3000,1000,2000,Provisional and revised
+2025-09-30,EU+ visa holders,Asylum,All,0,0,0,Provisional and revised
+2025-09-30,EU+ visa holders,Other,All,2000,0,1000,Provisional and revised
+2025-12-31,EU+ visa holders,All,All,36000,15000,21000,Provisional and revised
+2025-12-31,EU+ visa holders,Work,All,16000,7000,9000,Provisional and revised
+2025-12-31,EU+ visa holders,Work,Main applicants,12000,6000,6000,Provisional and revised
+2025-12-31,EU+ visa holders,Work,Dependants,4000,1000,3000,Provisional and revised
+2025-12-31,EU+ visa holders,Study,All,14000,7000,7000,Provisional and revised
+2025-12-31,EU+ visa holders,Study,Main applicants,14000,7000,7000,Provisional and revised
+2025-12-31,EU+ visa holders,Study,Dependants,0,0,0,Provisional and revised
+2025-12-31,EU+ visa holders,Family,All,3000,1000,2000,Provisional and revised
+2025-12-31,EU+ visa holders,Asylum,All,0,0,0,Provisional and revised
+2025-12-31,EU+ visa holders,Other,All,2000,0,2000,Provisional and revised
+2026-03-31,EU+ visa holders,All,All,37000,16000,21000,Provisional
+2026-03-31,EU+ visa holders,Work,All,16000,8000,8000,Provisional
+2026-03-31,EU+ visa holders,Work,Main applicants,12000,6000,6000,Provisional
+2026-03-31,EU+ visa holders,Work,Dependants,4000,1000,3000,Provisional
+2026-03-31,EU+ visa holders,Study,All,14000,7000,7000,Provisional
+2026-03-31,EU+ visa holders,Study,Main applicants,14000,7000,7000,Provisional
+2026-03-31,EU+ visa holders,Study,Dependants,0,0,0,Provisional
+2026-03-31,EU+ visa holders,Family,All,3000,1000,2000,Provisional
+2026-03-31,EU+ visa holders,Asylum,All,0,0,0,Provisional
+2026-03-31,EU+ visa holders,Other,All,3000,0,3000,Provisional
+2026-06-30,EU+ visa holders,All,All,37000,16000,21000,Provisional
+2026-06-30,EU+ visa holders,Work,All,16000,8000,8000,Provisional
+2026-06-30,EU+ visa holders,Work,Main applicants,12000,7000,5000,Provisional
+2026-06-30,EU+ visa holders,Work,Dependants,4000,1000,3000,Provisional
+2026-06-30,EU+ visa holders,Study,All,14000,6000,8000,Provisional
+2026-06-30,EU+ visa holders,Study,Main applicants,14000,6000,8000,Provisional
+2026-06-30,EU+ visa holders,Study,Dependants,0,0,0,Provisional
+2026-06-30,EU+ visa holders,Family,All,3000,1000,2000,Provisional
+2026-06-30,EU+ visa holders,Asylum,All,0,0,0,Provisional
+2026-06-30,EU+ visa holders,Other,All,3000,0,3000,Provisional
+2019-06-30,Non-EU+,All,All,347000,167000,179000,Unflagged
+2019-06-30,Non-EU+,Work,All,89000,44000,45000,Unflagged
+2019-06-30,Non-EU+,Work,Main applicants,56000,30000,26000,Unflagged
+2019-06-30,Non-EU+,Work,Dependants,33000,14000,19000,Unflagged
+2019-06-30,Non-EU+,Study,All,126000,103000,24000,Unflagged
+2019-06-30,Non-EU+,Study,Main applicants,119000,96000,23000,Unflagged
+2019-06-30,Non-EU+,Study,Dependants,7000,7000,0,Unflagged
+2019-06-30,Non-EU+,Family,All,65000,10000,55000,Unflagged
+2019-06-30,Non-EU+,Humanitarian,All,6000,0,6000,Unflagged
+2019-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2019-06-30,Non-EU+,Humanitarian,Resettlement,6000,0,6000,Unflagged
+2019-06-30,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2019-06-30,Non-EU+,Asylum,All,39000,2000,36000,Unflagged
+2019-06-30,Non-EU+,Other,All,22000,8000,14000,Unflagged
+2019-09-30,Non-EU+,All,All,351000,180000,171000,Unflagged
+2019-09-30,Non-EU+,Work,All,95000,52000,43000,Unflagged
+2019-09-30,Non-EU+,Work,Main applicants,59000,36000,24000,Unflagged
+2019-09-30,Non-EU+,Work,Dependants,35000,16000,19000,Unflagged
+2019-09-30,Non-EU+,Study,All,116000,106000,10000,Unflagged
+2019-09-30,Non-EU+,Study,Main applicants,109000,100000,9000,Unflagged
+2019-09-30,Non-EU+,Study,Dependants,8000,7000,1000,Unflagged
+2019-09-30,Non-EU+,Family,All,71000,11000,60000,Unflagged
+2019-09-30,Non-EU+,Humanitarian,All,6000,0,6000,Unflagged
+2019-09-30,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2019-09-30,Non-EU+,Humanitarian,Resettlement,6000,0,6000,Unflagged
+2019-09-30,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2019-09-30,Non-EU+,Asylum,All,41000,2000,39000,Unflagged
+2019-09-30,Non-EU+,Other,All,22000,8000,14000,Unflagged
+2019-12-31,Non-EU+,All,All,368000,182000,186000,Unflagged
+2019-12-31,Non-EU+,Work,All,99000,52000,47000,Unflagged
+2019-12-31,Non-EU+,Work,Main applicants,62000,35000,27000,Unflagged
+2019-12-31,Non-EU+,Work,Dependants,37000,17000,21000,Unflagged
+2019-12-31,Non-EU+,Study,All,120000,108000,12000,Unflagged
+2019-12-31,Non-EU+,Study,Main applicants,112000,101000,10000,Unflagged
+2019-12-31,Non-EU+,Study,Dependants,9000,7000,2000,Unflagged
+2019-12-31,Non-EU+,Family,All,78000,11000,66000,Unflagged
+2019-12-31,Non-EU+,Humanitarian,All,6000,0,6000,Unflagged
+2019-12-31,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2019-12-31,Non-EU+,Humanitarian,Resettlement,6000,0,6000,Unflagged
+2019-12-31,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2019-12-31,Non-EU+,Asylum,All,42000,2000,40000,Unflagged
+2019-12-31,Non-EU+,Other,All,23000,9000,14000,Unflagged
+2020-03-31,Non-EU+,All,All,388000,222000,166000,Unflagged
+2020-03-31,Non-EU+,Work,All,102000,54000,48000,Unflagged
+2020-03-31,Non-EU+,Work,Main applicants,63000,36000,27000,Unflagged
+2020-03-31,Non-EU+,Work,Dependants,39000,18000,21000,Unflagged
+2020-03-31,Non-EU+,Study,All,135000,142000,-7000,Unflagged
+2020-03-31,Non-EU+,Study,Main applicants,124000,134000,-10000,Unflagged
+2020-03-31,Non-EU+,Study,Dependants,11000,8000,3000,Unflagged
+2020-03-31,Non-EU+,Family,All,82000,13000,69000,Unflagged
+2020-03-31,Non-EU+,Humanitarian,All,5000,0,5000,Unflagged
+2020-03-31,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2020-03-31,Non-EU+,Humanitarian,Resettlement,5000,0,5000,Unflagged
+2020-03-31,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2020-03-31,Non-EU+,Asylum,All,42000,2000,40000,Unflagged
+2020-03-31,Non-EU+,Other,All,23000,11000,11000,Unflagged
+2020-06-30,Non-EU+,All,All,331000,216000,115000,Unflagged
+2020-06-30,Non-EU+,Work,All,80000,48000,32000,Unflagged
+2020-06-30,Non-EU+,Work,Main applicants,49000,33000,17000,Unflagged
+2020-06-30,Non-EU+,Work,Dependants,30000,15000,15000,Unflagged
+2020-06-30,Non-EU+,Study,All,124000,142000,-18000,Unflagged
+2020-06-30,Non-EU+,Study,Main applicants,114000,134000,-20000,Unflagged
+2020-06-30,Non-EU+,Study,Dependants,10000,8000,2000,Unflagged
+2020-06-30,Non-EU+,Family,All,68000,14000,54000,Unflagged
+2020-06-30,Non-EU+,Humanitarian,All,4000,0,4000,Unflagged
+2020-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2020-06-30,Non-EU+,Humanitarian,Resettlement,4000,0,4000,Unflagged
+2020-06-30,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2020-06-30,Non-EU+,Asylum,All,38000,1000,37000,Unflagged
+2020-06-30,Non-EU+,Other,All,17000,11000,6000,Unflagged
+2020-09-30,Non-EU+,All,All,260000,199000,60000,Unflagged
+2020-09-30,Non-EU+,Work,All,68000,42000,26000,Unflagged
+2020-09-30,Non-EU+,Work,Main applicants,42000,28000,14000,Unflagged
+2020-09-30,Non-EU+,Work,Dependants,26000,14000,12000,Unflagged
+2020-09-30,Non-EU+,Study,All,77000,131000,-53000,Unflagged
+2020-09-30,Non-EU+,Study,Main applicants,69000,124000,-55000,Unflagged
+2020-09-30,Non-EU+,Study,Dependants,8000,7000,2000,Unflagged
+2020-09-30,Non-EU+,Family,All,59000,16000,43000,Unflagged
+2020-09-30,Non-EU+,Humanitarian,All,2000,0,2000,Unflagged
+2020-09-30,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2020-09-30,Non-EU+,Humanitarian,Resettlement,2000,0,2000,Unflagged
+2020-09-30,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2020-09-30,Non-EU+,Asylum,All,37000,1000,36000,Unflagged
+2020-09-30,Non-EU+,Other,All,16000,10000,6000,Unflagged
+2020-12-31,Non-EU+,All,All,294000,192000,101000,Unflagged
+2020-12-31,Non-EU+,Work,All,71000,42000,29000,Unflagged
+2020-12-31,Non-EU+,Work,Main applicants,42000,28000,15000,Unflagged
+2020-12-31,Non-EU+,Work,Dependants,29000,15000,14000,Unflagged
+2020-12-31,Non-EU+,Study,All,112000,122000,-11000,Unflagged
+2020-12-31,Non-EU+,Study,Main applicants,100000,116000,-16000,Unflagged
+2020-12-31,Non-EU+,Study,Dependants,12000,6000,6000,Unflagged
+2020-12-31,Non-EU+,Family,All,56000,18000,38000,Unflagged
+2020-12-31,Non-EU+,Humanitarian,All,1000,0,1000,Unflagged
+2020-12-31,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2020-12-31,Non-EU+,Humanitarian,Resettlement,1000,0,1000,Unflagged
+2020-12-31,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2020-12-31,Non-EU+,Asylum,All,35000,1000,34000,Unflagged
+2020-12-31,Non-EU+,Other,All,20000,9000,11000,Unflagged
+2021-03-31,Non-EU+,All,All,297000,147000,150000,Unflagged
+2021-03-31,Non-EU+,Work,All,70000,38000,32000,Unflagged
+2021-03-31,Non-EU+,Work,Main applicants,40000,24000,16000,Unflagged
+2021-03-31,Non-EU+,Work,Dependants,30000,14000,16000,Unflagged
+2021-03-31,Non-EU+,Study,All,124000,83000,41000,Unflagged
+2021-03-31,Non-EU+,Study,Main applicants,109000,77000,32000,Unflagged
+2021-03-31,Non-EU+,Study,Dependants,15000,6000,9000,Unflagged
+2021-03-31,Non-EU+,Family,All,51000,18000,32000,Unflagged
+2021-03-31,Non-EU+,Humanitarian,All,1000,0,1000,Unflagged
+2021-03-31,Non-EU+,Humanitarian,Hong Kong BN(O),0,0,0,Unflagged
+2021-03-31,Non-EU+,Humanitarian,Resettlement,0,0,0,Unflagged
+2021-03-31,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2021-03-31,Non-EU+,Asylum,All,31000,1000,30000,Unflagged
+2021-03-31,Non-EU+,Other,All,21000,6000,15000,Unflagged
+2021-06-30,Non-EU+,All,All,363000,120000,242000,Unflagged
+2021-06-30,Non-EU+,Work,All,95000,36000,59000,Unflagged
+2021-06-30,Non-EU+,Work,Main applicants,55000,24000,31000,Unflagged
+2021-06-30,Non-EU+,Work,Dependants,41000,12000,28000,Unflagged
+2021-06-30,Non-EU+,Study,All,133000,73000,59000,Unflagged
+2021-06-30,Non-EU+,Study,Main applicants,115000,69000,46000,Unflagged
+2021-06-30,Non-EU+,Study,Dependants,18000,4000,14000,Unflagged
+2021-06-30,Non-EU+,Family,All,64000,9000,54000,Unflagged
+2021-06-30,Non-EU+,Humanitarian,All,10000,0,10000,Unflagged
+2021-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),9000,0,9000,Unflagged
+2021-06-30,Non-EU+,Humanitarian,Resettlement,1000,0,1000,Unflagged
+2021-06-30,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2021-06-30,Non-EU+,Asylum,All,36000,0,36000,Unflagged
+2021-06-30,Non-EU+,Other,All,25000,2000,24000,Unflagged
+2021-09-30,Non-EU+,All,All,531000,98000,433000,Unflagged
+2021-09-30,Non-EU+,Work,All,121000,32000,89000,Unflagged
+2021-09-30,Non-EU+,Work,Main applicants,68000,21000,47000,Unflagged
+2021-09-30,Non-EU+,Work,Dependants,53000,11000,42000,Unflagged
+2021-09-30,Non-EU+,Study,All,225000,55000,171000,Unflagged
+2021-09-30,Non-EU+,Study,Main applicants,199000,50000,149000,Unflagged
+2021-09-30,Non-EU+,Study,Dependants,26000,5000,22000,Unflagged
+2021-09-30,Non-EU+,Family,All,69000,9000,60000,Unflagged
+2021-09-30,Non-EU+,Humanitarian,All,44000,0,44000,Unflagged
+2021-09-30,Non-EU+,Humanitarian,Hong Kong BN(O),28000,0,28000,Unflagged
+2021-09-30,Non-EU+,Humanitarian,Resettlement,16000,0,16000,Unflagged
+2021-09-30,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2021-09-30,Non-EU+,Asylum,All,43000,0,43000,Unflagged
+2021-09-30,Non-EU+,Other,All,28000,2000,26000,Unflagged
+2021-12-31,Non-EU+,All,All,610000,88000,522000,Unflagged
+2021-12-31,Non-EU+,Work,All,145000,28000,117000,Unflagged
+2021-12-31,Non-EU+,Work,Main applicants,82000,19000,63000,Unflagged
+2021-12-31,Non-EU+,Work,Dependants,64000,10000,54000,Unflagged
+2021-12-31,Non-EU+,Study,All,259000,49000,211000,Unflagged
+2021-12-31,Non-EU+,Study,Main applicants,223000,44000,179000,Unflagged
+2021-12-31,Non-EU+,Study,Dependants,36000,4000,32000,Unflagged
+2021-12-31,Non-EU+,Family,All,68000,9000,59000,Unflagged
+2021-12-31,Non-EU+,Humanitarian,All,57000,0,57000,Unflagged
+2021-12-31,Non-EU+,Humanitarian,Hong Kong BN(O),39000,0,39000,Unflagged
+2021-12-31,Non-EU+,Humanitarian,Resettlement,18000,0,18000,Unflagged
+2021-12-31,Non-EU+,Humanitarian,Ukraine,0,0,0,Unflagged
+2021-12-31,Non-EU+,Asylum,All,55000,0,55000,Unflagged
+2021-12-31,Non-EU+,Other,All,26000,2000,24000,Unflagged
+2022-03-31,Non-EU+,All,All,719000,85000,634000,Unflagged
+2022-03-31,Non-EU+,Work,All,179000,26000,153000,Unflagged
+2022-03-31,Non-EU+,Work,Main applicants,102000,17000,84000,Unflagged
+2022-03-31,Non-EU+,Work,Dependants,77000,9000,68000,Unflagged
+2022-03-31,Non-EU+,Study,All,304000,47000,257000,Unflagged
+2022-03-31,Non-EU+,Study,Main applicants,252000,42000,210000,Unflagged
+2022-03-31,Non-EU+,Study,Dependants,52000,4000,48000,Unflagged
+2022-03-31,Non-EU+,Family,All,71000,10000,61000,Unflagged
+2022-03-31,Non-EU+,Humanitarian,All,77000,0,77000,Unflagged
+2022-03-31,Non-EU+,Humanitarian,Hong Kong BN(O),50000,0,50000,Unflagged
+2022-03-31,Non-EU+,Humanitarian,Resettlement,19000,0,19000,Unflagged
+2022-03-31,Non-EU+,Humanitarian,Ukraine,7000,0,7000,Unflagged
+2022-03-31,Non-EU+,Asylum,All,63000,0,63000,Unflagged
+2022-03-31,Non-EU+,Other,All,26000,2000,24000,Unflagged
+2022-06-30,Non-EU+,All,All,838000,88000,750000,Unflagged
+2022-06-30,Non-EU+,Work,All,209000,26000,184000,Unflagged
+2022-06-30,Non-EU+,Work,Main applicants,119000,17000,102000,Unflagged
+2022-06-30,Non-EU+,Work,Dependants,90000,9000,81000,Unflagged
+2022-06-30,Non-EU+,Study,All,315000,50000,265000,Unflagged
+2022-06-30,Non-EU+,Study,Main applicants,258000,45000,213000,Unflagged
+2022-06-30,Non-EU+,Study,Dependants,57000,5000,53000,Unflagged
+2022-06-30,Non-EU+,Family,All,64000,10000,54000,Unflagged
+2022-06-30,Non-EU+,Humanitarian,All,151000,0,151000,Unflagged
+2022-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),57000,0,57000,Unflagged
+2022-06-30,Non-EU+,Humanitarian,Resettlement,20000,0,20000,Unflagged
+2022-06-30,Non-EU+,Humanitarian,Ukraine,74000,0,74000,Unflagged
+2022-06-30,Non-EU+,Asylum,All,70000,0,70000,Unflagged
+2022-06-30,Non-EU+,Other,All,28000,2000,26000,Unflagged
+2022-09-30,Non-EU+,All,All,999000,98000,901000,Unflagged
+2022-09-30,Non-EU+,Work,All,253000,25000,228000,Unflagged
+2022-09-30,Non-EU+,Work,Main applicants,143000,16000,128000,Unflagged
+2022-09-30,Non-EU+,Work,Dependants,109000,9000,100000,Unflagged
+2022-09-30,Non-EU+,Study,All,401000,61000,341000,Unflagged
+2022-09-30,Non-EU+,Study,Main applicants,325000,55000,270000,Unflagged
+2022-09-30,Non-EU+,Study,Dependants,76000,5000,71000,Unflagged
+2022-09-30,Non-EU+,Family,All,62000,11000,51000,Unflagged
+2022-09-30,Non-EU+,Humanitarian,All,174000,0,174000,Unflagged
+2022-09-30,Non-EU+,Humanitarian,Hong Kong BN(O),56000,0,56000,Unflagged
+2022-09-30,Non-EU+,Humanitarian,Resettlement,7000,0,7000,Unflagged
+2022-09-30,Non-EU+,Humanitarian,Ukraine,112000,0,112000,Unflagged
+2022-09-30,Non-EU+,Asylum,All,80000,0,80000,Unflagged
+2022-09-30,Non-EU+,Other,All,28000,2000,27000,Unflagged
+2022-12-31,Non-EU+,All,All,1091000,110000,981000,Unflagged
+2022-12-31,Non-EU+,Work,All,291000,26000,266000,Unflagged
+2022-12-31,Non-EU+,Work,Main applicants,162000,16000,146000,Unflagged
+2022-12-31,Non-EU+,Work,Dependants,130000,9000,120000,Unflagged
+2022-12-31,Non-EU+,Study,All,430000,71000,359000,Unflagged
+2022-12-31,Non-EU+,Study,Main applicants,326000,66000,260000,Unflagged
+2022-12-31,Non-EU+,Study,Dependants,104000,6000,98000,Unflagged
+2022-12-31,Non-EU+,Family,All,67000,10000,57000,Unflagged
+2022-12-31,Non-EU+,Humanitarian,All,190000,0,190000,Unflagged
+2022-12-31,Non-EU+,Humanitarian,Hong Kong BN(O),56000,0,55000,Unflagged
+2022-12-31,Non-EU+,Humanitarian,Resettlement,6000,0,6000,Unflagged
+2022-12-31,Non-EU+,Humanitarian,Ukraine,129000,0,129000,Unflagged
+2022-12-31,Non-EU+,Asylum,All,85000,0,84000,Unflagged
+2022-12-31,Non-EU+,Other,All,27000,2000,25000,Unflagged
+2023-03-31,Non-EU+,All,All,1170000,122000,1047000,Unflagged
+2023-03-31,Non-EU+,Work,All,333000,28000,305000,Unflagged
+2023-03-31,Non-EU+,Work,Main applicants,181000,18000,164000,Unflagged
+2023-03-31,Non-EU+,Work,Dependants,151000,10000,141000,Unflagged
+2023-03-31,Non-EU+,Study,All,461000,81000,379000,Unflagged
+2023-03-31,Non-EU+,Study,Main applicants,337000,75000,263000,Unflagged
+2023-03-31,Non-EU+,Study,Dependants,124000,7000,117000,Unflagged
+2023-03-31,Non-EU+,Family,All,76000,10000,66000,Unflagged
+2023-03-31,Non-EU+,Humanitarian,All,190000,0,190000,Unflagged
+2023-03-31,Non-EU+,Humanitarian,Hong Kong BN(O),53000,0,52000,Unflagged
+2023-03-31,Non-EU+,Humanitarian,Resettlement,4000,0,4000,Unflagged
+2023-03-31,Non-EU+,Humanitarian,Ukraine,133000,0,133000,Unflagged
+2023-03-31,Non-EU+,Asylum,All,86000,1000,85000,Unflagged
+2023-03-31,Non-EU+,Other,All,25000,2000,23000,Unflagged
+2023-06-30,Non-EU+,All,All,1182000,137000,1045000,Unflagged
+2023-06-30,Non-EU+,Work,All,389000,31000,359000,Unflagged
+2023-06-30,Non-EU+,Work,Main applicants,206000,19000,187000,Unflagged
+2023-06-30,Non-EU+,Work,Dependants,183000,11000,172000,Unflagged
+2023-06-30,Non-EU+,Study,All,473000,91000,382000,Unflagged
+2023-06-30,Non-EU+,Study,Main applicants,341000,83000,259000,Unflagged
+2023-06-30,Non-EU+,Study,Dependants,131000,8000,123000,Unflagged
+2023-06-30,Non-EU+,Family,All,88000,11000,77000,Unflagged
+2023-06-30,Non-EU+,Humanitarian,All,126000,1000,125000,Unflagged
+2023-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),48000,0,48000,Unflagged
+2023-06-30,Non-EU+,Humanitarian,Resettlement,3000,0,3000,Unflagged
+2023-06-30,Non-EU+,Humanitarian,Ukraine,75000,1000,74000,Unflagged
+2023-06-30,Non-EU+,Asylum,All,85000,1000,84000,Unflagged
+2023-06-30,Non-EU+,Other,All,21000,2000,19000,Unflagged
+2023-09-30,Non-EU+,All,All,1193000,163000,1031000,Unflagged
+2023-09-30,Non-EU+,Work,All,426000,36000,391000,Unflagged
+2023-09-30,Non-EU+,Work,Main applicants,218000,22000,196000,Unflagged
+2023-09-30,Non-EU+,Work,Dependants,208000,13000,195000,Unflagged
+2023-09-30,Non-EU+,Study,All,486000,106000,381000,Unflagged
+2023-09-30,Non-EU+,Study,Main applicants,349000,97000,252000,Unflagged
+2023-09-30,Non-EU+,Study,Dependants,137000,9000,128000,Unflagged
+2023-09-30,Non-EU+,Family,All,93000,13000,79000,Unflagged
+2023-09-30,Non-EU+,Humanitarian,All,88000,4000,84000,Unflagged
+2023-09-30,Non-EU+,Humanitarian,Hong Kong BN(O),41000,0,40000,Unflagged
+2023-09-30,Non-EU+,Humanitarian,Resettlement,2000,0,2000,Unflagged
+2023-09-30,Non-EU+,Humanitarian,Ukraine,45000,3000,42000,Unflagged
+2023-09-30,Non-EU+,Asylum,All,82000,2000,80000,Unflagged
+2023-09-30,Non-EU+,Other,All,18000,3000,15000,Unflagged
+2023-12-31,Non-EU+,All,All,1188000,182000,1005000,Unflagged
+2023-12-31,Non-EU+,Work,All,471000,41000,430000,Unflagged
+2023-12-31,Non-EU+,Work,Main applicants,231000,26000,205000,Unflagged
+2023-12-31,Non-EU+,Work,Dependants,240000,15000,225000,Unflagged
+2023-12-31,Non-EU+,Study,All,461000,114000,348000,Unflagged
+2023-12-31,Non-EU+,Study,Main applicants,328000,103000,225000,Unflagged
+2023-12-31,Non-EU+,Study,Dependants,133000,10000,123000,Unflagged
+2023-12-31,Non-EU+,Family,All,89000,16000,73000,Unflagged
+2023-12-31,Non-EU+,Humanitarian,All,75000,6000,70000,Unflagged
+2023-12-31,Non-EU+,Humanitarian,Hong Kong BN(O),35000,1000,35000,Unflagged
+2023-12-31,Non-EU+,Humanitarian,Resettlement,4000,0,4000,Unflagged
+2023-12-31,Non-EU+,Humanitarian,Ukraine,36000,5000,31000,Unflagged
+2023-12-31,Non-EU+,Asylum,All,75000,2000,73000,Unflagged
+2023-12-31,Non-EU+,Other,All,16000,3000,12000,Unflagged
+2024-03-31,Non-EU+,All,All,1115000,212000,903000,Unflagged
+2024-03-31,Non-EU+,Work,All,468000,47000,421000,Unflagged
+2024-03-31,Non-EU+,Work,Main applicants,213000,30000,184000,Unflagged
+2024-03-31,Non-EU+,Work,Dependants,255000,18000,238000,Unflagged
+2024-03-31,Non-EU+,Study,All,402000,130000,272000,Unflagged
+2024-03-31,Non-EU+,Study,Main applicants,301000,116000,186000,Unflagged
+2024-03-31,Non-EU+,Study,Dependants,101000,14000,86000,Unflagged
+2024-03-31,Non-EU+,Family,All,84000,19000,65000,Unflagged
+2024-03-31,Non-EU+,Humanitarian,All,67000,8000,60000,Unflagged
+2024-03-31,Non-EU+,Humanitarian,Hong Kong BN(O),31000,1000,30000,Unflagged
+2024-03-31,Non-EU+,Humanitarian,Resettlement,7000,0,7000,Unflagged
+2024-03-31,Non-EU+,Humanitarian,Ukraine,30000,7000,23000,Unflagged
+2024-03-31,Non-EU+,Asylum,All,78000,3000,75000,Unflagged
+2024-03-31,Non-EU+,Other,All,15000,4000,11000,Unflagged
+2024-06-30,Non-EU+,All,All,1063000,238000,825000,Unflagged
+2024-06-30,Non-EU+,Work,All,435000,55000,381000,Unflagged
+2024-06-30,Non-EU+,Work,Main applicants,190000,34000,156000,Unflagged
+2024-06-30,Non-EU+,Work,Dependants,245000,21000,225000,Unflagged
+2024-06-30,Non-EU+,Study,All,386000,142000,244000,Unflagged
+2024-06-30,Non-EU+,Study,Main applicants,299000,124000,175000,Unflagged
+2024-06-30,Non-EU+,Study,Dependants,87000,18000,69000,Unflagged
+2024-06-30,Non-EU+,Family,All,84000,23000,61000,Unflagged
+2024-06-30,Non-EU+,Humanitarian,All,62000,10000,52000,Unflagged
+2024-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),27000,1000,25000,Unflagged
+2024-06-30,Non-EU+,Humanitarian,Resettlement,8000,0,8000,Unflagged
+2024-06-30,Non-EU+,Humanitarian,Ukraine,27000,8000,19000,Unflagged
+2024-06-30,Non-EU+,Asylum,All,81000,4000,77000,Unflagged
+2024-06-30,Non-EU+,Other,All,15000,5000,10000,Unflagged
+2024-09-30,Non-EU+,All,All,924000,247000,676000,Unflagged
+2024-09-30,Non-EU+,Work,All,367000,60000,307000,Unflagged
+2024-09-30,Non-EU+,Work,Main applicants,155000,38000,117000,Unflagged
+2024-09-30,Non-EU+,Work,Dependants,212000,22000,190000,Unflagged
+2024-09-30,Non-EU+,Study,All,322000,152000,169000,Unflagged
+2024-09-30,Non-EU+,Study,Main applicants,264000,132000,132000,Unflagged
+2024-09-30,Non-EU+,Study,Dependants,57000,20000,37000,Unflagged
+2024-09-30,Non-EU+,Family,All,86000,15000,71000,Unflagged
+2024-09-30,Non-EU+,Humanitarian,All,55000,11000,45000,Unflagged
+2024-09-30,Non-EU+,Humanitarian,Hong Kong BN(O),22000,2000,21000,Unflagged
+2024-09-30,Non-EU+,Humanitarian,Resettlement,10000,0,10000,Unflagged
+2024-09-30,Non-EU+,Humanitarian,Ukraine,23000,9000,14000,Unflagged
+2024-09-30,Non-EU+,Asylum,All,80000,4000,76000,Unflagged
+2024-09-30,Non-EU+,Other,All,14000,5000,9000,Unflagged
+2024-12-31,Non-EU+,All,All,780000,269000,511000,Unflagged
+2024-12-31,Non-EU+,Work,All,272000,68000,205000,Unflagged
+2024-12-31,Non-EU+,Work,Main applicants,115000,43000,73000,Unflagged
+2024-12-31,Non-EU+,Work,Dependants,157000,25000,132000,Unflagged
+2024-12-31,Non-EU+,Study,All,274000,160000,114000,Unflagged
+2024-12-31,Non-EU+,Study,Main applicants,254000,138000,116000,Unflagged
+2024-12-31,Non-EU+,Study,Dependants,20000,23000,-2000,Unflagged
+2024-12-31,Non-EU+,Family,All,84000,17000,66000,Unflagged
+2024-12-31,Non-EU+,Humanitarian,All,49000,13000,36000,Unflagged
+2024-12-31,Non-EU+,Humanitarian,Hong Kong BN(O),21000,2000,19000,Unflagged
+2024-12-31,Non-EU+,Humanitarian,Resettlement,8000,0,8000,Unflagged
+2024-12-31,Non-EU+,Humanitarian,Ukraine,20000,11000,10000,Unflagged
+2024-12-31,Non-EU+,Asylum,All,87000,5000,82000,Unflagged
+2024-12-31,Non-EU+,Other,All,14000,7000,7000,Unflagged
+2025-03-31,Non-EU+,All,All,708000,280000,428000,Revised
+2025-03-31,Non-EU+,Work,All,214000,71000,143000,Revised
+2025-03-31,Non-EU+,Work,Main applicants,97000,45000,52000,Revised
+2025-03-31,Non-EU+,Work,Dependants,118000,27000,91000,Revised
+2025-03-31,Non-EU+,Study,All,280000,168000,112000,Revised
+2025-03-31,Non-EU+,Study,Main applicants,264000,141000,123000,Revised
+2025-03-31,Non-EU+,Study,Dependants,16000,27000,-11000,Revised
+2025-03-31,Non-EU+,Family,All,72000,15000,57000,Revised
+2025-03-31,Non-EU+,Humanitarian,All,44000,14000,30000,Revised
+2025-03-31,Non-EU+,Humanitarian,Hong Kong BN(O),18000,2000,17000,Revised
+2025-03-31,Non-EU+,Humanitarian,Resettlement,8000,0,8000,Revised
+2025-03-31,Non-EU+,Humanitarian,Ukraine,18000,13000,5000,Revised
+2025-03-31,Non-EU+,Asylum,All,89000,5000,84000,Revised
+2025-03-31,Non-EU+,Other,All,9000,6000,3000,Revised
+2025-06-30,Non-EU+,All,All,671000,292000,379000,Revised
+2025-06-30,Non-EU+,Work,All,180000,75000,105000,Revised
+2025-06-30,Non-EU+,Work,Main applicants,85000,47000,38000,Revised
+2025-06-30,Non-EU+,Work,Dependants,95000,28000,67000,Revised
+2025-06-30,Non-EU+,Study,All,290000,168000,122000,Revised
+2025-06-30,Non-EU+,Study,Main applicants,275000,142000,133000,Revised
+2025-06-30,Non-EU+,Study,Dependants,15000,26000,-11000,Revised
+2025-06-30,Non-EU+,Family,All,61000,17000,44000,Revised
+2025-06-30,Non-EU+,Humanitarian,All,39000,20000,18000,Revised
+2025-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),16000,2000,14000,Revised
+2025-06-30,Non-EU+,Humanitarian,Resettlement,7000,0,7000,Revised
+2025-06-30,Non-EU+,Humanitarian,Ukraine,15000,18000,-3000,Revised
+2025-06-30,Non-EU+,Asylum,All,93000,5000,87000,Revised
+2025-06-30,Non-EU+,Other,All,8000,7000,1000,Revised
+2025-09-30,Non-EU+,All,All,662000,291000,372000,Provisional and revised
+2025-09-30,Non-EU+,Work,All,169000,75000,94000,Provisional and revised
+2025-09-30,Non-EU+,Work,Main applicants,78000,47000,31000,Provisional and revised
+2025-09-30,Non-EU+,Work,Dependants,91000,28000,63000,Provisional and revised
+2025-09-30,Non-EU+,Study,All,303000,165000,138000,Provisional and revised
+2025-09-30,Non-EU+,Study,Main applicants,286000,141000,145000,Provisional and revised
+2025-09-30,Non-EU+,Study,Dependants,17000,24000,-7000,Provisional and revised
+2025-09-30,Non-EU+,Family,All,52000,17000,35000,Provisional and revised
+2025-09-30,Non-EU+,Humanitarian,All,35000,21000,13000,Provisional and revised
+2025-09-30,Non-EU+,Humanitarian,Hong Kong BN(O),13000,2000,11000,Provisional and revised
+2025-09-30,Non-EU+,Humanitarian,Resettlement,7000,0,7000,Provisional and revised
+2025-09-30,Non-EU+,Humanitarian,Ukraine,15000,20000,-5000,Provisional and revised
+2025-09-30,Non-EU+,Asylum,All,95000,6000,89000,Provisional and revised
+2025-09-30,Non-EU+,Other,All,9000,7000,2000,Provisional and revised
+2025-12-31,Non-EU+,All,All,636000,295000,341000,Provisional and revised
+2025-12-31,Non-EU+,Work,All,159000,77000,82000,Provisional and revised
+2025-12-31,Non-EU+,Work,Main applicants,72000,48000,24000,Provisional and revised
+2025-12-31,Non-EU+,Work,Dependants,87000,28000,59000,Provisional and revised
+2025-12-31,Non-EU+,Study,All,299000,167000,132000,Provisional and revised
+2025-12-31,Non-EU+,Study,Main applicants,281000,143000,138000,Provisional and revised
+2025-12-31,Non-EU+,Study,Dependants,18000,24000,-6000,Provisional and revised
+2025-12-31,Non-EU+,Family,All,47000,18000,29000,Provisional and revised
+2025-12-31,Non-EU+,Humanitarian,All,33000,22000,12000,Provisional and revised
+2025-12-31,Non-EU+,Humanitarian,Hong Kong BN(O),12000,2000,10000,Provisional and revised
+2025-12-31,Non-EU+,Humanitarian,Resettlement,6000,0,6000,Provisional and revised
+2025-12-31,Non-EU+,Humanitarian,Ukraine,15000,20000,-5000,Provisional and revised
+2025-12-31,Non-EU+,Asylum,All,88000,6000,82000,Provisional and revised
+2025-12-31,Non-EU+,Other,All,10000,6000,4000,Provisional and revised
+2026-03-31,Non-EU+,All,All,591000,297000,294000,Provisional
+2026-03-31,Non-EU+,Work,All,149000,83000,66000,Provisional
+2026-03-31,Non-EU+,Work,Main applicants,66000,53000,13000,Provisional
+2026-03-31,Non-EU+,Work,Dependants,83000,30000,53000,Provisional
+2026-03-31,Non-EU+,Study,All,273000,163000,110000,Provisional
+2026-03-31,Non-EU+,Study,Main applicants,258000,143000,115000,Provisional
+2026-03-31,Non-EU+,Study,Dependants,16000,20000,-4000,Provisional
+2026-03-31,Non-EU+,Family,All,45000,19000,26000,Provisional
+2026-03-31,Non-EU+,Humanitarian,All,31000,21000,10000,Provisional
+2026-03-31,Non-EU+,Humanitarian,Hong Kong BN(O),11000,2000,10000,Provisional
+2026-03-31,Non-EU+,Humanitarian,Resettlement,5000,0,5000,Provisional
+2026-03-31,Non-EU+,Humanitarian,Ukraine,15000,19000,-5000,Provisional
+2026-03-31,Non-EU+,Asylum,All,82000,6000,76000,Provisional
+2026-03-31,Non-EU+,Other,All,12000,6000,6000,Provisional
+2026-06-30,Non-EU+,All,All,550000,292000,258000,Provisional
+2026-06-30,Non-EU+,Work,All,135000,85000,50000,Provisional
+2026-06-30,Non-EU+,Work,Main applicants,60000,53000,6000,Provisional
+2026-06-30,Non-EU+,Work,Dependants,75000,32000,43000,Provisional
+2026-06-30,Non-EU+,Study,All,257000,155000,102000,Provisional
+2026-06-30,Non-EU+,Study,Main applicants,242000,134000,108000,Provisional
+2026-06-30,Non-EU+,Study,Dependants,15000,21000,-6000,Provisional
+2026-06-30,Non-EU+,Family,All,43000,20000,23000,Provisional
+2026-06-30,Non-EU+,Humanitarian,All,28000,18000,10000,Provisional
+2026-06-30,Non-EU+,Humanitarian,Hong Kong BN(O),10000,3000,7000,Provisional
+2026-06-30,Non-EU+,Humanitarian,Resettlement,4000,0,4000,Provisional
+2026-06-30,Non-EU+,Humanitarian,Ukraine,15000,16000,-1000,Provisional
+2026-06-30,Non-EU+,Asylum,All,73000,6000,68000,Provisional
+2026-06-30,Non-EU+,Other,All,13000,7000,6000,Provisional
