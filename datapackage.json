@@ -246,7 +246,7 @@
     {
       "name": "top-nationalities",
       "path": "data/top-nationalities.csv",
-      "title": "The ten largest nationalities arriving and leaving in each group, last five years",
+      "title": "The ten largest nationalities in each group in the latest year, arriving and leaving, with the last five years",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -379,12 +379,12 @@
           {
             "name": "lower",
             "type": "integer",
-            "description": "Lower end of ONS's 90% range."
+            "description": "Lower end of ONS's 90% range. For all, EU+ and non-EU+ nationals this is where ONS expects later revisions to land; for British nationals it is a 90% confidence range for the true value."
           },
           {
             "name": "upper",
             "type": "integer",
-            "description": "Upper end of ONS's 90% range."
+            "description": "Upper end of ONS's 90% range. For all, EU+ and non-EU+ nationals this is where ONS expects later revisions to land; for British nationals it is a 90% confidence range for the true value."
           }
         ]
       }
