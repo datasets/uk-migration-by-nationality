@@ -307,7 +307,7 @@
           {
             "name": "people",
             "type": "integer",
-            "description": "People, to the nearest thousand. Leaves out asylum seekers and resettled refugees, but includes the Ukraine and Hong Kong schemes.",
+            "description": "People, to the nearest thousand, so 0 means fewer than 500. Leaves out asylum seekers and resettled refugees, but includes the Ukraine and Hong Kong schemes.",
             "constraints": {
               "minimum": 0
             }
