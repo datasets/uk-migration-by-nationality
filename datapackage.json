@@ -620,14 +620,14 @@
                 "filter": "datum.net == datum.top"
               },
               {
-                "calculate": "[format(datum.net, ','), 'year to ' + utcFormat(datum.end, '%B %Y')]",
+                "calculate": "[format(datum.net, ','), 'year to ' + utcFormat(datum.end, '%b %Y')]",
                 "as": "lab"
               }
             ],
             "mark": {
               "type": "text",
               "align": "left",
-              "dx": 30,
+              "dx": 20,
               "dy": -10,
               "color": "#111827",
               "fontWeight": "bold"
